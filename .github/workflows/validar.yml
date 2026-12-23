@@ -1,0 +1,19 @@
+name: Validar README
+
+# Em pull requests: o README.md precisa corresponder ao que o gerador produz a partir dos dados.
+# (Fluxo ainda não testado no GitHub Actions.)
+on:
+  pull_request:
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - run: python3 scripts/gerar_readme.py
+      - name: README está em dia?
+        run: git diff --exit-code README.md

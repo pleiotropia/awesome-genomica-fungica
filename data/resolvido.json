@@ -1,0 +1,2744 @@
+{
+ "gerado_em": "2026-12-23",
+ "itens": {
+  "qc:fastp": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/bioinformatics/bty560",
+    "titulo": "fastp: an ultra-fast all-in-one FASTQ preprocessor",
+    "autor1": "Chen",
+    "ano": 2018,
+    "periodico": "Bioinformatics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "fastp: an ultra-fast all-in-one FASTQ preprocessor|Chen|2018"
+   },
+   "repo_existe": true,
+   "versao": "v1.4.0",
+   "fonte": "GitHub (tag)"
+  },
+  "qc:FastQC": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v0.13.0",
+   "fonte": "GitHub (tag)"
+  },
+  "qc:MultiQC": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/bioinformatics/btw354",
+    "titulo": "MultiQC: summarize analysis results for multiple tools and samples in a single report",
+    "autor1": "Ewels",
+    "ano": 2016,
+    "periodico": "Bioinformatics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "MultiQC: summarize analysis results for multiple tools and samples in a single report|Ewels|2016"
+   },
+   "repo_existe": true,
+   "versao": "v1.35",
+   "fonte": "GitHub (tag)"
+  },
+  "qc:SeqKit": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1371/journal.pone.0163962",
+    "titulo": "SeqKit: A Cross-Platform and Ultrafast Toolkit for FASTA/Q File Manipulation",
+    "autor1": "Shen",
+    "ano": 2016,
+    "periodico": "PLOS ONE",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "SeqKit: A Cross-Platform and Ultrafast Toolkit for FASTA/Q File Manipulation|Shen|2016"
+   },
+   "repo_existe": true,
+   "versao": "v2.14.0",
+   "fonte": "GitHub (tag)"
+  },
+  "qc:NanoPlot / NanoPack": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/bioinformatics/bty149",
+    "titulo": "NanoPack: visualizing and processing long-read sequencing data",
+    "autor1": "De Coster",
+    "ano": 2018,
+    "periodico": "Bioinformatics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "NanoPack: visualizing and processing long-read sequencing data|De Coster|2018"
+   },
+   "repo_existe": true,
+   "versao": "v1.48.0",
+   "fonte": "GitHub (tag)"
+  },
+  "qc:Filtlong": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v0.3.1",
+   "fonte": "GitHub (tag)"
+  },
+  "qc:Kraken 2": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1186/s13059-019-1891-0",
+    "titulo": "Improved metagenomic analysis with Kraken 2",
+    "autor1": "Wood",
+    "ano": 2019,
+    "periodico": "Genome Biology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Improved metagenomic analysis with Kraken 2|Wood|2019"
+   },
+   "repo_existe": true,
+   "versao": "2.17.2",
+   "fonte": "GitHub (tag)"
+  },
+  "qc:Bracken": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.7717/peerj-cs.104",
+    "titulo": "Bracken: estimating species abundance in metagenomics data",
+    "autor1": "Lu",
+    "ano": 2017,
+    "periodico": "PeerJ Computer Science",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Bracken: estimating species abundance in metagenomics data|Lu|2017"
+   },
+   "repo_existe": true,
+   "versao": "v3.1",
+   "fonte": "GitHub (tag)"
+  },
+  "qc:Jellyfish": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/bioinformatics/btr011",
+    "titulo": "A fast, lock-free approach for efficient parallel counting of occurrences of\n                    <i>k</i>\n                    -mers",
+    "autor1": "Marçais",
+    "ano": 2011,
+    "periodico": "Bioinformatics",
+    "sim": 0.976,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "A fast, lock-free approach for efficient parallel counting of occurrences of k-mers|Marçais|2011"
+   },
+   "repo_existe": true,
+   "versao": "v2.3.1",
+   "fonte": "GitHub (tag)"
+  },
+  "qc:GenomeScope 2.0": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/s41467-020-14998-3",
+    "titulo": "GenomeScope 2.0 and Smudgeplot for reference-free profiling of polyploid genomes",
+    "autor1": "Ranallo-Benavidez",
+    "ano": 2020,
+    "periodico": "Nature Communications",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "GenomeScope 2.0 and Smudgeplot for reference-free profiling of polyploid genomes|Ranallo-Benavidez|2020"
+   },
+   "repo_existe": true,
+   "versao": "v2.1.0",
+   "fonte": "GitHub (tag)"
+  },
+  "montagem:Dorado": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v2.2.0",
+   "fonte": "GitHub (tag)"
+  },
+  "montagem:Flye": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/s41587-019-0072-8",
+    "titulo": "Assembly of long, error-prone reads using repeat graphs",
+    "autor1": "Kolmogorov",
+    "ano": 2019,
+    "periodico": "Nature Biotechnology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Assembly of long, error-prone reads using repeat graphs|Kolmogorov|2019"
+   },
+   "repo_existe": true,
+   "versao": "2.9.7",
+   "fonte": "GitHub (tag)"
+  },
+  "montagem:NextDenovo": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1186/s13059-024-03252-4",
+    "titulo": "NextDenovo: an efficient error correction and accurate assembly tool for noisy long reads",
+    "autor1": "Hu",
+    "ano": 2024,
+    "periodico": "Genome Biology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "NextDenovo: an efficient error correction and accurate assembly tool for noisy long reads|Hu|2024"
+   },
+   "repo_existe": true,
+   "versao": "v2.5.2",
+   "fonte": "GitHub (tag)"
+  },
+  "montagem:Canu": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1101/gr.215087.116",
+    "titulo": "Canu: scalable and accurate long-read assembly via adaptive\n                    <i>k</i>\n                    -mer weighting and repeat separation",
+    "autor1": "Koren",
+    "ano": 2017,
+    "periodico": "Genome Research",
+    "sim": 0.98,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Canu: scalable and accurate long-read assembly via adaptive k-mer weighting and repeat separation|Koren|2017"
+   },
+   "repo_existe": true,
+   "versao": "v2.3",
+   "fonte": "GitHub (tag)"
+  },
+  "montagem:hifiasm": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/s41592-020-01056-5",
+    "titulo": "Haplotype-resolved de novo assembly using phased assembly graphs with hifiasm",
+    "autor1": "Cheng",
+    "ano": 2021,
+    "periodico": "Nature Methods",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Haplotype-resolved de novo assembly using phased assembly graphs with hifiasm|Cheng|2021"
+   },
+   "repo_existe": true,
+   "versao": "0.25.0",
+   "fonte": "GitHub (tag)"
+  },
+  "montagem:SPAdes": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1089/cmb.2012.0021",
+    "titulo": "SPAdes: A New Genome Assembly Algorithm and Its Applications to Single-Cell Sequencing",
+    "autor1": "Bankevich",
+    "ano": 2012,
+    "periodico": "Journal of Computational Biology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "SPAdes: a new genome assembly algorithm and its applications to single-cell sequencing|Bankevich|2012"
+   },
+   "repo_existe": true,
+   "versao": "v4.3.0",
+   "fonte": "GitHub (tag)"
+  },
+  "montagem:Medaka": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v2.3.0",
+   "fonte": "GitHub (tag)"
+  },
+  "montagem:Racon": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1101/gr.214270.116",
+    "titulo": "Fast and accurate de novo genome assembly from long uncorrected reads",
+    "autor1": "Vaser",
+    "ano": 2017,
+    "periodico": "Genome Research",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Fast and accurate de novo genome assembly from long uncorrected reads|Vaser|2017"
+   },
+   "repo_existe": true,
+   "versao": "1.5.0",
+   "fonte": "GitHub (tag)"
+  },
+  "montagem:Pilon": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1371/journal.pone.0112963",
+    "titulo": "Pilon: An Integrated Tool for Comprehensive Microbial Variant Detection and Genome Assembly Improvement",
+    "autor1": "Walker",
+    "ano": 2014,
+    "periodico": "PLoS ONE",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Pilon: an integrated tool for comprehensive microbial variant detection and genome assembly improvement|Walker|2014"
+   },
+   "repo_existe": true,
+   "versao": "v1.24",
+   "fonte": "GitHub (tag)"
+  },
+  "montagem:Polypolish": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1371/journal.pcbi.1009802",
+    "titulo": "Polypolish: Short-read polishing of long-read bacterial genome assemblies",
+    "autor1": "Wick",
+    "ano": 2022,
+    "periodico": "PLOS Computational Biology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Polypolish: Short-read polishing of long-read bacterial genome assemblies|Wick|2022"
+   },
+   "repo_existe": true,
+   "versao": "v0.7.1",
+   "fonte": "GitHub (tag)"
+  },
+  "montagem:NextPolish": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/bioinformatics/btz891",
+    "titulo": "NextPolish: a fast and efficient genome polishing tool for long-read assembly",
+    "autor1": "Hu",
+    "ano": 2020,
+    "periodico": "Bioinformatics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "NextPolish: a fast and efficient genome polishing tool for long-read assembly|Hu|2020"
+   },
+   "repo_existe": true,
+   "versao": "v1.4.1",
+   "fonte": "GitHub (tag)"
+  },
+  "montagem:RagTag": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1186/s13059-022-02823-7",
+    "titulo": "Automated assembly scaffolding using RagTag elevates a new tomato system for high-throughput genome editing",
+    "autor1": "Alonge",
+    "ano": 2022,
+    "periodico": "Genome Biology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Automated assembly scaffolding using RagTag elevates a new tomato system for high-throughput genome editing|Alonge|2022"
+   },
+   "repo_existe": true,
+   "versao": "v2.1.1",
+   "fonte": "GitHub (tag)"
+  },
+  "montagem:minimap2": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/bioinformatics/bty191",
+    "titulo": "Minimap2: pairwise alignment for nucleotide sequences",
+    "autor1": "Li",
+    "ano": 2018,
+    "periodico": "Bioinformatics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Minimap2: pairwise alignment for nucleotide sequences|Li|2018"
+   },
+   "repo_existe": true,
+   "versao": "v2.31",
+   "fonte": "GitHub (tag)"
+  },
+  "montagem:BWA-MEM2": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v2.3",
+   "fonte": "GitHub (tag)"
+  },
+  "montagem:SAMtools": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/gigascience/giab008",
+    "titulo": "Twelve years of SAMtools and BCFtools",
+    "autor1": "Danecek",
+    "ano": 2021,
+    "periodico": "GigaScience",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Twelve years of SAMtools and BCFtools|Danecek|2021"
+   },
+   "repo_existe": true,
+   "versao": "1.25",
+   "fonte": "GitHub (tag)"
+  },
+  "qualidade_montagem:QUAST": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/bioinformatics/btt086",
+    "titulo": "QUAST: quality assessment tool for genome assemblies",
+    "autor1": "Gurevich",
+    "ano": 2013,
+    "periodico": "Bioinformatics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "QUAST: quality assessment tool for genome assemblies|Gurevich|2013"
+   },
+   "repo_existe": true,
+   "versao": "quast_5.3.0",
+   "fonte": "GitHub (tag)"
+  },
+  "qualidade_montagem:BUSCO": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/molbev/msab199",
+    "titulo": "BUSCO Update: Novel and Streamlined Workflows along with Broader and Deeper Phylogenetic Coverage for Scoring of Eukaryotic, Prokaryotic, and Viral Genomes",
+    "autor1": "Manni",
+    "ano": 2021,
+    "periodico": "Molecular Biology and Evolution",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "BUSCO Update: Novel and Streamlined Workflows along with Broader and Deeper Phylogenetic Coverage for Scoring of Eukaryotic, Prokaryotic, and Viral Genomes|Manni|2021"
+   },
+   "versao": "6.1.0",
+   "fonte": "Bioconda"
+  },
+  "qualidade_montagem:compleasm": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/bioinformatics/btad595",
+    "titulo": "compleasm: a faster and more accurate reimplementation of BUSCO",
+    "autor1": "Huang",
+    "ano": 2023,
+    "periodico": "Bioinformatics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "compleasm: a faster and more accurate reimplementation of BUSCO|Huang|2023"
+   },
+   "repo_existe": true,
+   "versao": "v0.2.10",
+   "fonte": "GitHub (tag)"
+  },
+  "qualidade_montagem:Merqury": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1186/s13059-020-02134-9",
+    "titulo": "Merqury: reference-free quality, completeness, and phasing assessment for genome assemblies",
+    "autor1": "Rhie",
+    "ano": 2020,
+    "periodico": "Genome Biology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Merqury: reference-free quality, completeness, and phasing assessment for genome assemblies|Rhie|2020"
+   },
+   "repo_existe": true,
+   "versao": "v1.4.1",
+   "fonte": "GitHub (tag)"
+  },
+  "qualidade_montagem:FCS (FCS-GX)": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1186/s13059-024-03198-7",
+    "titulo": "Rapid and sensitive detection of genome contamination at scale with FCS-GX",
+    "autor1": "Astashyn",
+    "ano": 2024,
+    "periodico": "Genome Biology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Rapid and sensitive detection of genome contamination at scale with FCS-GX|Astashyn|2024"
+   },
+   "repo_existe": true,
+   "versao": "v0.5.5",
+   "fonte": "GitHub (tag)"
+  },
+  "qualidade_montagem:OMArk": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/s41587-024-02147-w",
+    "titulo": "Quality assessment of gene repertoire annotations with OMArk",
+    "autor1": "Nevers",
+    "ano": 2025,
+    "periodico": "Nature Biotechnology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Quality assessment of gene repertoire annotations with OMArk|Nevers|2025"
+   },
+   "repo_existe": true,
+   "versao": "v0.6.0",
+   "fonte": "GitHub (tag)"
+  },
+  "qualidade_montagem:pyani-plus": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v1.0.1",
+   "fonte": "GitHub (tag)"
+  },
+  "qualidade_montagem:skani": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/s41592-023-02018-3",
+    "titulo": "Fast and robust metagenomic sequence comparison through sparse chaining with skani",
+    "autor1": "Shaw",
+    "ano": 2023,
+    "periodico": "Nature Methods",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Fast and robust metagenomic sequence comparison through sparse chaining with skani|Shaw|2023"
+   },
+   "repo_existe": true,
+   "versao": "v0.4.0",
+   "fonte": "GitHub (tag)"
+  },
+  "qualidade_montagem:Mash": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1186/s13059-016-0997-x",
+    "titulo": "Mash: fast genome and metagenome distance estimation using MinHash",
+    "autor1": "Ondov",
+    "ano": 2016,
+    "periodico": "Genome Biology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Mash: fast genome and metagenome distance estimation using MinHash|Ondov|2016"
+   },
+   "repo_existe": true,
+   "versao": "v2.3",
+   "fonte": "GitHub (tag)"
+  },
+  "anotacao:Funannotate": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v1.9.1",
+   "fonte": "GitHub (tag)"
+  },
+  "anotacao:BRAKER3": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1101/gr.278090.123",
+    "titulo": "BRAKER3: Fully automated genome annotation using RNA-seq and protein evidence with GeneMark-ETP, AUGUSTUS, and TSEBRA",
+    "autor1": "Gabriel",
+    "ano": 2024,
+    "periodico": "Genome Research",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "BRAKER3: Fully automated genome annotation using RNA-seq and protein evidence with GeneMark-ETP, AUGUSTUS, and TSEBRA|Gabriel|2024"
+   },
+   "repo_existe": true,
+   "versao": "v3.06",
+   "fonte": "GitHub (tag)"
+  },
+  "anotacao:AUGUSTUS": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v3.6.0",
+   "fonte": "GitHub (tag)"
+  },
+  "anotacao:Liftoff": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/bioinformatics/btaa1016",
+    "titulo": "Liftoff: accurate mapping of gene annotations",
+    "autor1": "Shumate",
+    "ano": 2021,
+    "periodico": "Bioinformatics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Liftoff: accurate mapping of gene annotations|Shumate|2021"
+   },
+   "repo_existe": true,
+   "versao": "1.6.3",
+   "fonte": "GitHub (tag)"
+  },
+  "anotacao:AGAT": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v1.7.0",
+   "fonte": "GitHub (tag)"
+  },
+  "anotacao:eggNOG-mapper": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/molbev/msab293",
+    "titulo": "eggNOG-mapper v2: Functional Annotation, Orthology Assignments, and Domain Prediction at the Metagenomic Scale",
+    "autor1": "Cantalapiedra",
+    "ano": 2021,
+    "periodico": "Molecular Biology and Evolution",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "eggNOG-mapper v2: Functional Annotation, Orthology Assignments, and Domain Prediction at the Metagenomic Scale|Cantalapiedra|2021"
+   },
+   "repo_existe": true,
+   "versao": "v2.1.15",
+   "fonte": "GitHub (tag)"
+  },
+  "anotacao:InterProScan": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/bioinformatics/btu031",
+    "titulo": "InterProScan 5: genome-scale protein function classification",
+    "autor1": "Jones",
+    "ano": 2014,
+    "periodico": "Bioinformatics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "InterProScan 5: genome-scale protein function classification|Jones|2014"
+   },
+   "repo_existe": true,
+   "versao": "5.59_91.0",
+   "fonte": "Bioconda"
+  },
+  "anotacao:DIAMOND": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/s41592-021-01101-x",
+    "titulo": "Sensitive protein alignments at tree-of-life scale using DIAMOND",
+    "autor1": "Buchfink",
+    "ano": 2021,
+    "periodico": "Nature Methods",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Sensitive protein alignments at tree-of-life scale using DIAMOND|Buchfink|2021"
+   },
+   "repo_existe": true,
+   "versao": "v2.2.9",
+   "fonte": "GitHub (tag)"
+  },
+  "anotacao:HMMER": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1371/journal.pcbi.1002195",
+    "titulo": "Accelerated Profile HMM Searches",
+    "autor1": "Eddy",
+    "ano": 2011,
+    "periodico": "PLoS Computational Biology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Accelerated Profile HMM Searches|Eddy|2011"
+   },
+   "repo_existe": true,
+   "versao": "hmmer-3.4",
+   "fonte": "GitHub (tag)"
+  },
+  "anotacao:RepeatModeler2": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1073/pnas.1921046117",
+    "titulo": "RepeatModeler2 for automated genomic discovery of transposable element families",
+    "autor1": "Flynn",
+    "ano": 2020,
+    "periodico": "Proceedings of the National Academy of Sciences",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "RepeatModeler2 for automated genomic discovery of transposable element families|Flynn|2020"
+   },
+   "repo_existe": true,
+   "versao": "2.0.9",
+   "fonte": "GitHub (tag)"
+  },
+  "anotacao:RepeatMasker": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v4.2.6",
+   "fonte": "GitHub (tag)"
+  },
+  "anotacao:EarlGrey": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/molbev/msae068",
+    "titulo": "Earl Grey: A Fully Automated User-Friendly Transposable Element Annotation and Analysis Pipeline",
+    "autor1": "Baril",
+    "ano": 2024,
+    "periodico": "Molecular Biology and Evolution",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Earl Grey: A Fully Automated User-Friendly Transposable Element Annotation and Analysis Pipeline|Baril|2024"
+   },
+   "repo_existe": true,
+   "versao": "v7.5.0",
+   "fonte": "GitHub (tag)"
+  },
+  "anotacao:tRNAscan-SE": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/nar/gkab688",
+    "titulo": "tRNAscan-SE 2.0: improved detection and functional classification of transfer RNA genes",
+    "autor1": "Chan",
+    "ano": 2021,
+    "periodico": "Nucleic Acids Research",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "tRNAscan-SE 2.0: improved detection and functional classification of transfer RNA genes|Chan|2021"
+   },
+   "repo_existe": true,
+   "versao": "v2.0.13",
+   "fonte": "GitHub (tag)"
+  },
+  "anotacao:Infernal": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/bioinformatics/btt509",
+    "titulo": "Infernal 1.1: 100-fold faster RNA homology searches",
+    "autor1": "Nawrocki",
+    "ano": 2013,
+    "periodico": "Bioinformatics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Infernal 1.1: 100-fold faster RNA homology searches|Nawrocki|2013"
+   },
+   "repo_existe": true,
+   "versao": "infernal-1.1.5",
+   "fonte": "GitHub (tag)"
+  },
+  "anotacao:antiSMASH": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/nar/gkaf334",
+    "titulo": "antiSMASH 8.0: extended gene cluster detection capabilities and analyses of chemistry, enzymology, and regulation",
+    "autor1": "Blin",
+    "ano": 2025,
+    "periodico": "Nucleic Acids Research",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "antiSMASH 8.0: extended gene cluster detection capabilities and analyses of chemistry, enzymology, and regulation|Blin|2025"
+   },
+   "repo_existe": true,
+   "versao": "8-0-4",
+   "fonte": "GitHub (tag)"
+  },
+  "anotacao:dbCAN3 (run_dbcan)": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/nar/gkad328",
+    "titulo": "dbCAN3: automated carbohydrate-active enzyme and substrate annotation",
+    "autor1": "Zheng",
+    "ano": 2023,
+    "periodico": "Nucleic Acids Research",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "dbCAN3: automated carbohydrate-active enzyme and substrate annotation|Zheng|2023"
+   },
+   "repo_existe": true,
+   "versao": "v5.2.9",
+   "fonte": "GitHub (tag)"
+  },
+  "comparativa:OrthoFinder": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1186/s13059-019-1832-y",
+    "titulo": "OrthoFinder: phylogenetic orthology inference for comparative genomics",
+    "autor1": "Emms",
+    "ano": 2019,
+    "periodico": "Genome Biology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "OrthoFinder: phylogenetic orthology inference for comparative genomics|Emms|2019"
+   },
+   "repo_existe": true,
+   "versao": "v3.0.1b1",
+   "fonte": "GitHub (tag)"
+  },
+  "comparativa:GENESPACE": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.7554/elife.78526",
+    "titulo": "GENESPACE tracks regions of interest and gene copy number variation across multiple genomes",
+    "autor1": "Lovell",
+    "ano": 2022,
+    "periodico": "eLife",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "GENESPACE tracks regions of interest and gene copy number variation across multiple genomes|Lovell|2022"
+   },
+   "repo_existe": true,
+   "versao": "v1.2.3",
+   "fonte": "GitHub (tag)"
+  },
+  "comparativa:CAFE 5": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/bioinformatics/btaa1022",
+    "titulo": "CAFE 5 models variation in evolutionary rates among gene families",
+    "autor1": "Mendes",
+    "ano": 2021,
+    "periodico": "Bioinformatics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "CAFE 5 models variation in evolutionary rates among gene families|Mendes|2020"
+   },
+   "repo_existe": true,
+   "versao": "v5.1b",
+   "fonte": "GitHub (tag)"
+  },
+  "comparativa:ntSynt": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1186/s12915-025-02455-w",
+    "titulo": "ntSynt: multi-genome synteny detection using minimizer graph mappings",
+    "autor1": "Coombe",
+    "ano": 2025,
+    "periodico": "BMC Biology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "ntSynt: multi-genome synteny detection using minimizer graph mappings|Coombe|2025"
+   },
+   "repo_existe": true,
+   "versao": "v1.0.9",
+   "fonte": "GitHub (tag)"
+  },
+  "comparativa:MCScanX": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/nar/gkr1293",
+    "titulo": "MCScanX: a toolkit for detection and evolutionary analysis of gene synteny and collinearity",
+    "autor1": "Wang",
+    "ano": 2012,
+    "periodico": "Nucleic Acids Research",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "MCScanX: a toolkit for detection and evolutionary analysis of gene synteny and collinearity|Wang|2012"
+   },
+   "repo_existe": true,
+   "versao": "v1.0.0",
+   "fonte": "GitHub (tag)"
+  },
+  "comparativa:SyRI": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1186/s13059-019-1911-0",
+    "titulo": "SyRI: finding genomic rearrangements and local sequence differences from whole-genome assemblies",
+    "autor1": "Goel",
+    "ano": 2019,
+    "periodico": "Genome Biology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "SyRI: finding genomic rearrangements and local sequence differences from whole-genome assemblies|Goel|2019"
+   },
+   "repo_existe": true,
+   "versao": "v1.8.2",
+   "fonte": "GitHub (tag)"
+  },
+  "comparativa:MUMmer4": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1371/journal.pcbi.1005944",
+    "titulo": "MUMmer4: A fast and versatile genome alignment system",
+    "autor1": "Marçais",
+    "ano": 2018,
+    "periodico": "PLOS Computational Biology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "MUMmer4: A fast and versatile genome alignment system|Marçais|2018"
+   },
+   "repo_existe": true,
+   "versao": "v4.0.1",
+   "fonte": "GitHub (tag)"
+  },
+  "comparativa:Minigraph-Cactus": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/s41587-023-01793-w",
+    "titulo": "Pangenome graph construction from genome alignments with Minigraph-Cactus",
+    "autor1": "Hickey",
+    "ano": 2024,
+    "periodico": "Nature Biotechnology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Pangenome graph construction from genome alignments with Minigraph-Cactus|Hickey|2024"
+   },
+   "repo_existe": true,
+   "versao": "v4.0.0",
+   "fonte": "GitHub (tag)"
+  },
+  "comparativa:PGGB": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/s41592-024-02430-3",
+    "titulo": "Building pangenome graphs",
+    "autor1": "Garrison",
+    "ano": 2024,
+    "periodico": "Nature Methods",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Building pangenome graphs|Garrison|2024"
+   },
+   "repo_existe": true,
+   "versao": "v0.7.4",
+   "fonte": "GitHub (tag)"
+  },
+  "comparativa:minigraph": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1186/s13059-020-02168-z",
+    "titulo": "The design and construction of reference pangenome graphs with minigraph",
+    "autor1": "Li",
+    "ano": 2020,
+    "periodico": "Genome Biology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "The design and construction of reference pangenome graphs with minigraph|Li|2020"
+   },
+   "repo_existe": true,
+   "versao": "v0.21",
+   "fonte": "GitHub (tag)"
+  },
+  "comparativa:vg": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/nbt.4227",
+    "titulo": "Variation graph toolkit improves read mapping by representing genetic variation in the reference",
+    "autor1": "Garrison",
+    "ano": 2018,
+    "periodico": "Nature Biotechnology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Variation graph toolkit improves read mapping by representing genetic variation in the reference|Garrison|2018"
+   },
+   "repo_existe": true,
+   "versao": "v1.79.0",
+   "fonte": "GitHub (tag)"
+  },
+  "comparativa:nf-core/pangenome": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "1.1.3",
+   "fonte": "GitHub (tag)"
+  },
+  "comparativa:Scoary2": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1186/s13059-024-03233-7",
+    "titulo": "Scoary2: rapid association of phenotypic multi-omics data with microbial pan-genomes",
+    "autor1": "Roder",
+    "ano": 2024,
+    "periodico": "Genome Biology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Scoary2: rapid association of phenotypic multi-omics data with microbial pan-genomes|Roder|2024"
+   },
+   "repo_existe": true,
+   "versao": "v0.0.17",
+   "fonte": "GitHub (tag)"
+  },
+  "comparativa:pyseer": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/bioinformatics/bty539",
+    "titulo": "pyseer: a comprehensive tool for microbial pangenome-wide association studies",
+    "autor1": "Lees",
+    "ano": 2018,
+    "periodico": "Bioinformatics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "pyseer: a comprehensive tool for microbial pangenome-wide association studies|Lees|2018"
+   },
+   "repo_existe": true,
+   "versao": "1.4.2",
+   "fonte": "GitHub (tag)"
+  },
+  "comparativa:treeWAS": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1371/journal.pcbi.1005958",
+    "titulo": "A phylogenetic method to perform genome-wide association studies in microbes that accounts for population structure and recombination",
+    "autor1": "Collins",
+    "ano": 2018,
+    "periodico": "PLOS Computational Biology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "A phylogenetic method to perform genome-wide association studies in microbes that accounts for population structure and recombination|Collins|2018"
+   },
+   "repo_existe": true,
+   "versao": "v1.1",
+   "fonte": "GitHub (tag)"
+  },
+  "comparativa:phytools": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1111/j.2041-210x.2011.00169.x",
+    "titulo": "phytools: an R package for phylogenetic comparative biology (and other things)",
+    "autor1": "Revell",
+    "ano": 2012,
+    "periodico": "Methods in Ecology and Evolution",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "phytools: an R package for phylogenetic comparative biology (and other things)|Revell|2012"
+   },
+   "repo_existe": true
+  },
+  "variantes:MycoSNP": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1007/978-1-0716-2417-3_17",
+    "titulo": "MycoSNP: A Portable Workflow for Performing Whole-Genome Sequencing Analysis of Candida auris",
+    "autor1": "Bagal",
+    "ano": 2022,
+    "periodico": "Methods in Molecular Biology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "MycoSNP: A Portable Workflow for Performing Whole-Genome Sequencing Analysis of Candida auris|Bagal|2022"
+   },
+   "repo_existe": true,
+   "versao": "v1.6.3",
+   "fonte": "GitHub (tag)"
+  },
+  "variantes:Snippy": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v4.6.0",
+   "fonte": "GitHub (tag)"
+  },
+  "variantes:snp-dists": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v1.2.0",
+   "fonte": "GitHub (tag)"
+  },
+  "variantes:SNP-sites": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1099/mgen.0.000056",
+    "titulo": "SNP-sites: rapid efficient extraction of SNPs from multi-FASTA alignments",
+    "autor1": "Page",
+    "ano": 2016,
+    "periodico": "Microbial Genomics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "SNP-sites: rapid efficient extraction of SNPs from multi-FASTA alignments|Page|2016"
+   },
+   "repo_existe": true,
+   "versao": "v2.5.1",
+   "fonte": "GitHub (tag)"
+  },
+  "variantes:GATK": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1101/gr.107524.110",
+    "titulo": "The Genome Analysis Toolkit: A MapReduce framework for analyzing next-generation DNA sequencing data",
+    "autor1": "McKenna",
+    "ano": 2010,
+    "periodico": "Genome Research",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "The Genome Analysis Toolkit: a MapReduce framework for analyzing next-generation DNA sequencing data|McKenna|2010"
+   },
+   "repo_existe": true,
+   "versao": "4.7.0.0",
+   "fonte": "GitHub (tag)"
+  },
+  "variantes:bcftools": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/gigascience/giab008",
+    "titulo": "Twelve years of SAMtools and BCFtools",
+    "autor1": "Danecek",
+    "ano": 2021,
+    "periodico": "GigaScience",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Twelve years of SAMtools and BCFtools|Danecek|2021"
+   },
+   "repo_existe": true,
+   "versao": "1.25",
+   "fonte": "GitHub (tag)"
+  },
+  "variantes:FreeBayes": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v1.3.10",
+   "fonte": "GitHub (tag)"
+  },
+  "variantes:DeepVariant": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/nbt.4235",
+    "titulo": "A universal SNP and small-indel variant caller using deep neural networks",
+    "autor1": "Poplin",
+    "ano": 2018,
+    "periodico": "Nature Biotechnology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "A universal SNP and small-indel variant caller using deep neural networks|Poplin|2018"
+   },
+   "repo_existe": true,
+   "versao": "v1.10.0",
+   "fonte": "GitHub (tag)"
+  },
+  "variantes:Clair3": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/s43588-022-00387-x",
+    "titulo": "Symphonizing pileup and full-alignment for deep learning-based long-read variant calling",
+    "autor1": "Zheng",
+    "ano": 2022,
+    "periodico": "Nature Computational Science",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Symphonizing pileup and full-alignment for deep learning-based long-read variant calling|Zheng|2022"
+   },
+   "repo_existe": true,
+   "versao": "v2.0.6",
+   "fonte": "GitHub (tag)"
+  },
+  "variantes:Sniffles2": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/s41587-023-02024-y",
+    "titulo": "Detection of mosaic and population-level structural variants with Sniffles2",
+    "autor1": "Smolka",
+    "ano": 2024,
+    "periodico": "Nature Biotechnology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Detection of mosaic and population-level structural variants with Sniffles2|Smolka|2024"
+   },
+   "repo_existe": true,
+   "versao": "v2.8.1",
+   "fonte": "GitHub (tag)"
+  },
+  "variantes:cuteSV": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1186/s13059-020-02107-y",
+    "titulo": "Long-read-based human genomic structural variation detection with cuteSV",
+    "autor1": "Jiang",
+    "ano": 2020,
+    "periodico": "Genome Biology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Long-read-based human genomic structural variation detection with cuteSV|Jiang|2020"
+   },
+   "repo_existe": true,
+   "versao": "cuteSV-v2.1.4",
+   "fonte": "GitHub (tag)"
+  },
+  "variantes:Delly": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/bioinformatics/bts378",
+    "titulo": "DELLY: structural variant discovery by integrated paired-end and split-read analysis",
+    "autor1": "Rausch",
+    "ano": 2012,
+    "periodico": "Bioinformatics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "DELLY: structural variant discovery by integrated paired-end and split-read analysis|Rausch|2012"
+   },
+   "repo_existe": true,
+   "versao": "v2.8.5",
+   "fonte": "GitHub (tag)"
+  },
+  "variantes:SnpEff": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.4161/fly.19695",
+    "titulo": "A program for annotating and predicting the effects of single nucleotide polymorphisms, SnpEff",
+    "autor1": "Cingolani",
+    "ano": 2012,
+    "periodico": "Fly",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "A program for annotating and predicting the effects of single nucleotide polymorphisms, SnpEff|Cingolani|2012"
+   },
+   "repo_existe": true,
+   "versao": "v5.4c",
+   "fonte": "GitHub (tag)"
+  },
+  "variantes:Ensembl VEP": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1186/s13059-016-0974-4",
+    "titulo": "The Ensembl Variant Effect Predictor",
+    "autor1": "McLaren",
+    "ano": 2016,
+    "periodico": "Genome Biology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "The Ensembl Variant Effect Predictor|McLaren|2016"
+   },
+   "repo_existe": true,
+   "versao": "116.3",
+   "fonte": "Bioconda"
+  },
+  "variantes:mosdepth": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/bioinformatics/btx699",
+    "titulo": "Mosdepth: quick coverage calculation for genomes and exomes",
+    "autor1": "Pedersen",
+    "ano": 2018,
+    "periodico": "Bioinformatics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Mosdepth: quick coverage calculation for genomes and exomes|Pedersen|2018"
+   },
+   "repo_existe": true,
+   "versao": "v0.3.15",
+   "fonte": "GitHub (tag)"
+  },
+  "variantes:Control-FREEC": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/bioinformatics/btr670",
+    "titulo": "Control-FREEC: a tool for assessing copy number and allelic content using next-generation sequencing data",
+    "autor1": "Boeva",
+    "ano": 2012,
+    "periodico": "Bioinformatics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Control-FREEC: a tool for assessing copy number and allelic content using next-generation sequencing data|Boeva|2012"
+   },
+   "repo_existe": true,
+   "versao": "v11.6b",
+   "fonte": "GitHub (tag)"
+  },
+  "variantes:CNVpytor": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/gigascience/giab074",
+    "titulo": "CNVpytor: a tool for copy number variation detection and analysis from read depth and allele imbalance in whole-genome sequencing",
+    "autor1": "Suvakov",
+    "ano": 2021,
+    "periodico": "GigaScience",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "CNVpytor: a tool for copy number variation detection and analysis from read depth and allele imbalance in whole-genome sequencing|Suvakov|2021"
+   },
+   "repo_existe": true,
+   "versao": "v1.3.2",
+   "fonte": "GitHub (tag)"
+  },
+  "variantes:Karyon": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/gigascience/giac088",
+    "titulo": "Karyon: a computational framework for the diagnosis of hybrids, aneuploids, and other nonstandard architectures in genome assemblies",
+    "autor1": "Naranjo-Ortiz",
+    "ano": 2022,
+    "periodico": "GigaScience",
+    "sim": 0.996,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Karyon: a computational framework for the diagnosis of hybrids, aneuploids, and other non-standard architectures in genome assemblies|Naranjo-Ortiz|2022"
+   },
+   "repo_existe": true,
+   "versao": "v1.2",
+   "fonte": "GitHub (tag)"
+  },
+  "variantes:pixy": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1111/1755-0998.13326",
+    "titulo": "<scp>pixy</scp>\n                    : Unbiased estimation of nucleotide diversity and divergence in the presence of missing data",
+    "autor1": "Korunes",
+    "ano": 2021,
+    "periodico": "Molecular Ecology Resources",
+    "sim": 0.96,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "pixy: Unbiased estimation of nucleotide diversity and divergence in the presence of missing data|Korunes|2021"
+   },
+   "repo_existe": true,
+   "versao": "2.2.6",
+   "fonte": "GitHub (tag)"
+  },
+  "variantes:scikit-allel": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v1.3.13",
+   "fonte": "GitHub (tag)"
+  },
+  "variantes:vcf2phylip": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v2.8",
+   "fonte": "GitHub (tag)"
+  },
+  "filogenia:MAFFT": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/molbev/mst010",
+    "titulo": "MAFFT Multiple Sequence Alignment Software Version 7: Improvements in Performance and Usability",
+    "autor1": "Katoh",
+    "ano": 2013,
+    "periodico": "Molecular Biology and Evolution",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "MAFFT Multiple Sequence Alignment Software Version 7: Improvements in Performance and Usability|Katoh|2013"
+   },
+   "versao": "7.525",
+   "fonte": "Bioconda"
+  },
+  "filogenia:trimAl": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/bioinformatics/btp348",
+    "titulo": "trimAl: a tool for automated alignment trimming in large-scale phylogenetic analyses",
+    "autor1": "Capella-Gutiérrez",
+    "ano": 2009,
+    "periodico": "Bioinformatics",
+    "sim": 1.0,
+    "status": "ok",
+    "consulta": "trimAl: a tool for automated alignment trimming in large-scale phylogenetic analyses|Capella-Gutiérrez|2009"
+   },
+   "repo_existe": true,
+   "versao": "v1.5.1",
+   "fonte": "GitHub (tag)"
+  },
+  "filogenia:ClipKIT": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1371/journal.pbio.3001007",
+    "titulo": "ClipKIT: A multiple sequence alignment trimming software for accurate phylogenomic inference",
+    "autor1": "Steenwyk",
+    "ano": 2020,
+    "periodico": "PLOS Biology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "ClipKIT: A multiple sequence alignment trimming software for accurate phylogenomic inference|Steenwyk|2020"
+   },
+   "repo_existe": true,
+   "versao": "v2.17.0",
+   "fonte": "GitHub (tag)"
+  },
+  "filogenia:IQ-TREE 2": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/molbev/msaa015",
+    "titulo": "IQ-TREE 2: New Models and Efficient Methods for Phylogenetic Inference in the Genomic Era",
+    "autor1": "Minh",
+    "ano": 2020,
+    "periodico": "Molecular Biology and Evolution",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "IQ-TREE 2: New Models and Efficient Methods for Phylogenetic Inference in the Genomic Era|Minh|2020"
+   },
+   "repo_existe": true,
+   "versao": "v2.4.0",
+   "fonte": "GitHub (tag)"
+  },
+  "filogenia:RAxML-NG": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/bioinformatics/btz305",
+    "titulo": "RAxML-NG: a fast, scalable and user-friendly tool for maximum likelihood phylogenetic inference",
+    "autor1": "Kozlov",
+    "ano": 2019,
+    "periodico": "Bioinformatics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "RAxML-NG: a fast, scalable and user-friendly tool for maximum likelihood phylogenetic inference|Kozlov|2019"
+   },
+   "repo_existe": true,
+   "versao": "2.0.4",
+   "fonte": "GitHub (tag)"
+  },
+  "filogenia:ASTRAL": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1186/s12859-018-2129-y",
+    "titulo": "ASTRAL-III: polynomial time species tree reconstruction from partially resolved gene trees",
+    "autor1": "Zhang",
+    "ano": 2018,
+    "periodico": "BMC Bioinformatics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "ASTRAL-III: polynomial time species tree reconstruction from partially resolved gene trees|Zhang|2018"
+   },
+   "repo_existe": true,
+   "versao": "v5.7.1",
+   "fonte": "GitHub (tag)"
+  },
+  "filogenia:TreeTime": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/ve/vex042",
+    "titulo": "TreeTime: Maximum-likelihood phylodynamic analysis",
+    "autor1": "Sagulenko",
+    "ano": 2018,
+    "periodico": "Virus Evolution",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "TreeTime: Maximum-likelihood phylodynamic analysis|Sagulenko|2018"
+   },
+   "repo_existe": true,
+   "versao": "v0.12.1",
+   "fonte": "GitHub (tag)"
+  },
+  "filogenia:BEAST 2": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1371/journal.pcbi.1006650",
+    "titulo": "BEAST 2.5: An advanced software platform for Bayesian evolutionary analysis",
+    "autor1": "Bouckaert",
+    "ano": 2019,
+    "periodico": "PLOS Computational Biology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "BEAST 2.5: An advanced software platform for Bayesian evolutionary analysis|Bouckaert|2019"
+   },
+   "repo_existe": true,
+   "versao": "v2.7.8",
+   "fonte": "GitHub (tag)"
+  },
+  "filogenia:Nextstrain Augur": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/bioinformatics/bty407",
+    "titulo": "Nextstrain: real-time tracking of pathogen evolution",
+    "autor1": "Hadfield",
+    "ano": 2018,
+    "periodico": "Bioinformatics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Nextstrain: real-time tracking of pathogen evolution|Hadfield|2018"
+   },
+   "repo_existe": true,
+   "versao": "34.3.0",
+   "fonte": "GitHub (tag)"
+  },
+  "filogenia:ggtree": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1111/2041-210x.12628",
+    "titulo": "<scp>ggtree</scp>\n                    : an\n                    <scp>r</scp>\n                    package for visualization and annotation of phylogenetic trees with their covariates and other associated data",
+    "autor1": "Yu",
+    "ano": 2017,
+    "periodico": "Methods in Ecology and Evolution",
+    "sim": 0.938,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "ggtree: an R package for visualization and annotation of phylogenetic trees with their covariates and other associated data|Yu|2017"
+   },
+   "repo_existe": true,
+   "versao": "4.0.5",
+   "fonte": "Bioconda"
+  },
+  "filogenia:ComplexHeatmap": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/bioinformatics/btw313",
+    "titulo": "Complex heatmaps reveal patterns and correlations in multidimensional genomic data",
+    "autor1": "Gu",
+    "ano": 2016,
+    "periodico": "Bioinformatics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Complex heatmaps reveal patterns and correlations in multidimensional genomic data|Gu|2016"
+   },
+   "repo_existe": true,
+   "versao": "2.26.1",
+   "fonte": "Bioconda"
+  },
+  "resistencia:ChroQueTas": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v1.0.1",
+   "fonte": "GitHub (tag)"
+  },
+  "resistencia:FungAMR": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/s41564-025-02084-7",
+    "titulo": "FungAMR: a comprehensive database for investigating fungal mutations associated with antimicrobial resistance",
+    "autor1": "Bédard",
+    "ano": 2025,
+    "periodico": "Nature Microbiology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "FungAMR: a comprehensive database for investigating fungal mutations associated with antimicrobial resistance|Bédard|2025"
+   },
+   "repo_existe": true,
+   "versao": "v1.0.0",
+   "fonte": "GitHub (tag)"
+  },
+  "resistencia:FUNGAR": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v2.0.3",
+   "fonte": "GitHub (tag)"
+  },
+  "resistencia:TheiaEuk (Public Health Bioinformatics)": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.3389/fpubh.2023.1198213",
+    "titulo": "TheiaEuk: a species-agnostic bioinformatics workflow for fungal genomic characterization",
+    "autor1": "Ambrosio",
+    "ano": 2023,
+    "periodico": "Frontiers in Public Health",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "TheiaEuk: a species-agnostic bioinformatics workflow for fungal genomic characterization|Ambrosio|2023"
+   },
+   "repo_existe": true,
+   "versao": "v5.0.0",
+   "fonte": "GitHub (tag)"
+  },
+  "expressao:nf-core/rnaseq": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "3.28.0",
+   "fonte": "GitHub (tag)"
+  },
+  "expressao:STAR": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/bioinformatics/bts635",
+    "titulo": "STAR: ultrafast universal RNA-seq aligner",
+    "autor1": "Dobin",
+    "ano": 2013,
+    "periodico": "Bioinformatics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "STAR: ultrafast universal RNA-seq aligner|Dobin|2013"
+   },
+   "repo_existe": true,
+   "versao": "2.7.11b",
+   "fonte": "GitHub (tag)"
+  },
+  "expressao:HISAT2": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/s41587-019-0201-4",
+    "titulo": "Graph-based genome alignment and genotyping with HISAT2 and HISAT-genotype",
+    "autor1": "Kim",
+    "ano": 2019,
+    "periodico": "Nature Biotechnology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Graph-based genome alignment and genotyping with HISAT2 and HISAT-genotype|Kim|2019"
+   },
+   "repo_existe": true,
+   "versao": "v2.2.3",
+   "fonte": "GitHub (tag)"
+  },
+  "expressao:Salmon": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/nmeth.4197",
+    "titulo": "Salmon provides fast and bias-aware quantification of transcript expression",
+    "autor1": "Patro",
+    "ano": 2017,
+    "periodico": "Nature Methods",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Salmon provides fast and bias-aware quantification of transcript expression|Patro|2017"
+   },
+   "repo_existe": true,
+   "versao": "v2.14.0",
+   "fonte": "GitHub (tag)"
+  },
+  "expressao:kallisto": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/nbt.3519",
+    "titulo": "Near-optimal probabilistic RNA-seq quantification",
+    "autor1": "Bray",
+    "ano": 2016,
+    "periodico": "Nature Biotechnology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Near-optimal probabilistic RNA-seq quantification|Bray|2016"
+   },
+   "repo_existe": true,
+   "versao": "v0.52.0",
+   "fonte": "GitHub (tag)"
+  },
+  "expressao:featureCounts (Subread)": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/bioinformatics/btt656",
+    "titulo": "featureCounts: an efficient general purpose program for assigning sequence reads to genomic features",
+    "autor1": "Liao",
+    "ano": 2014,
+    "periodico": "Bioinformatics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "featureCounts: an efficient general purpose program for assigning sequence reads to genomic features|Liao|2014"
+   },
+   "repo_existe": true,
+   "versao": "2.1.1",
+   "fonte": "Bioconda"
+  },
+  "expressao:StringTie": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/nbt.3122",
+    "titulo": "StringTie enables improved reconstruction of a transcriptome from RNA-seq reads",
+    "autor1": "Pertea",
+    "ano": 2015,
+    "periodico": "Nature Biotechnology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "StringTie enables improved reconstruction of a transcriptome from RNA-seq reads|Pertea|2015"
+   },
+   "repo_existe": true,
+   "versao": "v3.0.3",
+   "fonte": "GitHub (tag)"
+  },
+  "expressao:DESeq2": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1186/s13059-014-0550-8",
+    "titulo": "Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2",
+    "autor1": "Love",
+    "ano": 2014,
+    "periodico": "Genome Biology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2|Love|2014"
+   },
+   "repo_existe": true,
+   "versao": "1.50.2",
+   "fonte": "Bioconda"
+  },
+  "expressao:edgeR": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/bioinformatics/btp616",
+    "titulo": "<tt>edgeR</tt>\n                    : a Bioconductor package for differential expression analysis of digital gene expression data",
+    "autor1": "Robinson",
+    "ano": 2010,
+    "periodico": "Bioinformatics",
+    "sim": 0.97,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "edgeR: a Bioconductor package for differential expression analysis of digital gene expression data|Robinson|2010"
+   },
+   "versao": "4.10.7",
+   "fonte": "Bioconda"
+  },
+  "expressao:limma": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/nar/gkv007",
+    "titulo": "limma powers differential expression analyses for RNA-sequencing and microarray studies",
+    "autor1": "Ritchie",
+    "ano": 2015,
+    "periodico": "Nucleic Acids Research",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "limma powers differential expression analyses for RNA-sequencing and microarray studies|Ritchie|2015"
+   },
+   "versao": "3.68.5",
+   "fonte": "Bioconda"
+  },
+  "expressao:clusterProfiler": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1016/j.xinn.2021.100141",
+    "titulo": "clusterProfiler 4.0: A universal enrichment tool for interpreting omics data",
+    "autor1": "Wu",
+    "ano": 2021,
+    "periodico": "The Innovation",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "clusterProfiler 4.0: A universal enrichment tool for interpreting omics data|Wu|2021"
+   },
+   "repo_existe": true,
+   "versao": "4.18.4",
+   "fonte": "Bioconda"
+  },
+  "expressao:fgsea": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1101/060012",
+    "titulo": "Fast gene set enrichment analysis",
+    "autor1": "Korotkevich",
+    "ano": 2016,
+    "periodico": "",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Fast gene set enrichment analysis|Korotkevich|2016"
+   },
+   "repo_existe": true,
+   "versao": "1.36.2",
+   "fonte": "Bioconda"
+  },
+  "expressao:Primer3": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/nar/gks596",
+    "titulo": "Primer3—new capabilities and interfaces",
+    "autor1": "Untergasser",
+    "ano": 2012,
+    "periodico": "Nucleic Acids Research",
+    "sim": 0.987,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Primer3 - new capabilities and interfaces|Untergasser|2012"
+   },
+   "repo_existe": true,
+   "versao": "v2.6.1",
+   "fonte": "GitHub (tag)"
+  },
+  "expressao:pcr (pacote R)": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.7717/peerj.4473",
+    "titulo": "pcr: an R package for quality assessment, analysis and testing of qPCR data",
+    "autor1": "Ahmed",
+    "ano": 2018,
+    "periodico": "PeerJ",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "pcr: an R package for quality assessment, analysis and testing of qPCR data|Ahmed|2018"
+   },
+   "repo_existe": true,
+   "versao": "V1.2.1",
+   "fonte": "GitHub (tag)"
+  },
+  "estrutural:AlphaFold 3": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/s41586-024-07487-w",
+    "titulo": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+    "autor1": "Abramson",
+    "ano": 2024,
+    "periodico": "Nature",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Accurate structure prediction of biomolecular interactions with AlphaFold 3|Abramson|2024"
+   },
+   "repo_existe": true,
+   "versao": "v3.0.5",
+   "fonte": "GitHub (tag)"
+  },
+  "estrutural:ColabFold": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/s41592-022-01488-1",
+    "titulo": "ColabFold: making protein folding accessible to all",
+    "autor1": "Mirdita",
+    "ano": 2022,
+    "periodico": "Nature Methods",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "ColabFold: making protein folding accessible to all|Mirdita|2022"
+   },
+   "repo_existe": true,
+   "versao": "v1.6.3",
+   "fonte": "GitHub (tag)"
+  },
+  "estrutural:Boltz": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v2.2.1",
+   "fonte": "GitHub (tag)"
+  },
+  "estrutural:Foldseek": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/s41587-023-01773-0",
+    "titulo": "Fast and accurate protein structure search with Foldseek",
+    "autor1": "van Kempen",
+    "ano": 2024,
+    "periodico": "Nature Biotechnology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Fast and accurate protein structure search with Foldseek|van Kempen|2024"
+   },
+   "repo_existe": true,
+   "versao": "11-b853a93",
+   "fonte": "GitHub (tag)"
+  },
+  "estrutural:AutoDock Vina": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1021/acs.jcim.1c00203",
+    "titulo": "AutoDock Vina 1.2.0: New Docking Methods, Expanded Force Field, and Python Bindings",
+    "autor1": "Eberhardt",
+    "ano": 2021,
+    "periodico": "Journal of Chemical Information and Modeling",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "AutoDock Vina 1.2.0: New Docking Methods, Expanded Force Field, and Python Bindings|Eberhardt|2021"
+   },
+   "repo_existe": true,
+   "versao": "v1.2.7",
+   "fonte": "GitHub (tag)"
+  },
+  "estrutural:GROMACS": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1016/j.softx.2015.06.001",
+    "titulo": "GROMACS: High performance molecular simulations through multi-level parallelism from laptops to supercomputers",
+    "autor1": "Abraham",
+    "ano": 2015,
+    "periodico": "SoftwareX",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "GROMACS: High performance molecular simulations through multi-level parallelism from laptops to supercomputers|Abraham|2015"
+   },
+   "repo_existe": true,
+   "versao": "v2026.4",
+   "fonte": "GitHub (tag)"
+  },
+  "estrutural:PyMOL (código aberto)": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v3.1.0",
+   "fonte": "GitHub (tag)"
+  },
+  "workflows:Nextflow": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/nbt.3820",
+    "titulo": "Nextflow enables reproducible computational workflows",
+    "autor1": "Di Tommaso",
+    "ano": 2017,
+    "periodico": "Nature Biotechnology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Nextflow enables reproducible computational workflows|Di Tommaso|2017"
+   },
+   "repo_existe": true,
+   "versao": "v26.10.9",
+   "fonte": "GitHub (tag)"
+  },
+  "workflows:nf-core": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/s41587-020-0439-x",
+    "titulo": "The nf-core framework for community-curated bioinformatics pipelines",
+    "autor1": "Ewels",
+    "ano": 2020,
+    "periodico": "Nature Biotechnology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "The nf-core framework for community-curated bioinformatics pipelines|Ewels|2020"
+   },
+   "repo_existe": true,
+   "versao": "4.2.2",
+   "fonte": "GitHub (tag)"
+  },
+  "workflows:Snakemake": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.12688/f1000research.29032.1",
+    "titulo": "Sustainable data analysis with Snakemake",
+    "autor1": "Mölder",
+    "ano": 2021,
+    "periodico": "F1000Research",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Sustainable data analysis with Snakemake|Mölder|2021"
+   },
+   "repo_existe": true,
+   "versao": "v9.27.2",
+   "fonte": "GitHub (tag)"
+  },
+  "workflows:Bioconda": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/s41592-018-0046-7",
+    "titulo": "Bioconda: sustainable and comprehensive software distribution for the life sciences",
+    "autor1": "",
+    "ano": 2018,
+    "periodico": "Nature Methods",
+    "sim": 1.0,
+    "status": "ok",
+    "consulta": "Bioconda: sustainable and comprehensive software distribution for the life sciences|Grüning|2018"
+   },
+   "repo_existe": true
+  },
+  "workflows:Mamba": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "2.10.0",
+   "fonte": "GitHub (tag)"
+  },
+  "workflows:Pixi": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v0.87.0",
+   "fonte": "GitHub (tag)"
+  },
+  "workflows:Apptainer": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v1.6.1",
+   "fonte": "GitHub (tag)"
+  },
+  "workflows:Quarto": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v1.12.4",
+   "fonte": "GitHub (tag)"
+  },
+  "workflows:WeasyPrint": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v70.0",
+   "fonte": "GitHub (tag)"
+  },
+  "workflows:DVC": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "3.67.1",
+   "fonte": "GitHub (tag)"
+  },
+  "consumo:PLINK 2": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1186/s13742-015-0047-8",
+    "titulo": "Second-generation PLINK: rising to the challenge of larger and richer datasets",
+    "autor1": "Chang",
+    "ano": 2015,
+    "periodico": "Gigascience",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Second-generation PLINK: rising to the challenge of larger and richer datasets|Chang|2015"
+   },
+   "repo_existe": true,
+   "versao": "2.0.0b1.post4",
+   "fonte": "Bioconda"
+  },
+  "consumo:CrossMap": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/bioinformatics/btt730",
+    "titulo": "CrossMap: a versatile tool for coordinate conversion between genome assemblies",
+    "autor1": "Zhao",
+    "ano": 2014,
+    "periodico": "Bioinformatics",
+    "sim": 0.987,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "CrossMap: versatile tool for coordinate conversion between genome assemblies|Zhao|2014"
+   },
+   "repo_existe": true,
+   "versao": "v0.7.4",
+   "fonte": "GitHub (tag)"
+  },
+  "consumo:Beagle": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1016/j.ajhg.2015.11.020",
+    "titulo": "Genotype Imputation with Millions of Reference Samples",
+    "autor1": "Browning",
+    "ano": 2016,
+    "periodico": "The American Journal of Human Genetics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Genotype imputation with millions of reference samples|Browning|2016"
+   },
+   "versao": "5.5_27Feb25.75f",
+   "fonte": "Bioconda"
+  },
+  "consumo:GLIMPSE": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/s41588-023-01438-3",
+    "titulo": "Imputation of low-coverage sequencing data from 150,119 UK Biobank genomes",
+    "autor1": "Rubinacci",
+    "ano": 2023,
+    "periodico": "Nature Genetics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Imputation of low-coverage sequencing data from 150,119 UK Biobank genomes|Rubinacci|2023"
+   },
+   "repo_existe": true,
+   "versao": "v2.1.0",
+   "fonte": "GitHub (tag)"
+  },
+  "consumo:Minimac4": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v4.1.7",
+   "fonte": "GitHub (tag)"
+  },
+  "consumo:ADMIXTURE": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1101/gr.094052.109",
+    "titulo": "Fast model-based estimation of ancestry in unrelated individuals",
+    "autor1": "Alexander",
+    "ano": 2009,
+    "periodico": "Genome Research",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Fast model-based estimation of ancestry in unrelated individuals|Alexander|2009"
+   },
+   "versao": "1.3.0",
+   "fonte": "Bioconda"
+  },
+  "consumo:EIGENSOFT (smartpca)": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1371/journal.pgen.0020190",
+    "titulo": "Population Structure and Eigenanalysis",
+    "autor1": "Patterson",
+    "ano": 2006,
+    "periodico": "PLoS Genetics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Population structure and eigenanalysis|Patterson|2006"
+   },
+   "repo_existe": true,
+   "versao": "v9.0.0",
+   "fonte": "GitHub (tag)"
+  },
+  "consumo:RFMix": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1016/j.ajhg.2013.06.020",
+    "titulo": "RFMix: A Discriminative Modeling Approach for Rapid and Robust Local-Ancestry Inference",
+    "autor1": "Maples",
+    "ano": 2013,
+    "periodico": "The American Journal of Human Genetics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "RFMix: a discriminative modeling approach for rapid and robust local-ancestry inference|Maples|2013"
+   },
+   "repo_existe": true
+  },
+  "consumo:Gnomix": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true
+  },
+  "consumo:Yleaf": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/molbev/msy080",
+    "titulo": "Yleaf: Software for Human Y-Chromosomal Haplogroup Inference from Next-Generation Sequencing Data",
+    "autor1": "Ralf",
+    "ano": 2018,
+    "periodico": "Molecular Biology and Evolution",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Yleaf: Software for Human Y-Chromosomal Haplogroup Inference from Next Generation Sequencing Data|Ralf|2018"
+   },
+   "repo_existe": true,
+   "versao": "v4.1.9",
+   "fonte": "GitHub (tag)"
+  },
+  "consumo:HaploGrep 3": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/nar/gkad284",
+    "titulo": "Haplogrep 3 - an interactive haplogroup classification and analysis platform",
+    "autor1": "Schönherr",
+    "ano": 2023,
+    "periodico": "Nucleic Acids Research",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Haplogrep 3 - an interactive haplogroup classification and analysis platform|Schönherr|2023"
+   },
+   "repo_existe": true,
+   "versao": "v3.3.2",
+   "fonte": "GitHub (tag)"
+  },
+  "consumo:PharmCAT": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1002/cpt.1568",
+    "titulo": "Pharmacogenomics Clinical Annotation Tool (Pharm\n                    <scp>CAT</scp>\n                    )",
+    "autor1": "Sangkuhl",
+    "ano": 2020,
+    "periodico": "Clinical Pharmacology &amp; Therapeutics",
+    "sim": 0.917,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Pharmacogenomics Clinical Annotation Tool (PharmCAT)|Sangkuhl|2020"
+   },
+   "repo_existe": true,
+   "versao": "v3.5.1",
+   "fonte": "GitHub (tag)"
+  },
+  "consumo:PGS Catalog / pgsc_calc": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/s41588-021-00783-5",
+    "titulo": "The Polygenic Score Catalog as an open database for reproducibility and systematic evaluation",
+    "autor1": "Lambert",
+    "ano": 2021,
+    "periodico": "Nature Genetics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "The Polygenic Score Catalog as an open database for reproducibility and systematic evaluation|Lambert|2021"
+   },
+   "repo_existe": true,
+   "versao": "v2.3.0",
+   "fonte": "GitHub (tag)"
+  },
+  "outras:nf-core/mag": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "5.5.0",
+   "fonte": "GitHub (tag)"
+  },
+  "outras:MEGAHIT": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1093/bioinformatics/btv033",
+    "titulo": "MEGAHIT: an ultra-fast single-node solution for large and complex metagenomics assembly via succinct <i>de Bruijn</i> graph",
+    "autor1": "Li",
+    "ano": 2015,
+    "periodico": "Bioinformatics",
+    "sim": 0.983,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "MEGAHIT: an ultra-fast single-node solution for large and complex metagenomics assembly via succinct de Bruijn graph|Li|2015"
+   },
+   "repo_existe": true,
+   "versao": "v1.2.9",
+   "fonte": "GitHub (tag)"
+  },
+  "outras:MetaPhlAn": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "4.3",
+   "fonte": "GitHub (tag)"
+  },
+  "outras:Bakta": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1099/mgen.0.000685",
+    "titulo": "Bakta: rapid and standardized annotation of bacterial genomes via alignment-free sequence identification",
+    "autor1": "Schwengers",
+    "ano": 2021,
+    "periodico": "Microbial Genomics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Bakta: rapid and standardized annotation of bacterial genomes via alignment-free sequence identification|Schwengers|2021"
+   },
+   "repo_existe": true,
+   "versao": "v1.12.2",
+   "fonte": "GitHub (tag)"
+  },
+  "outras:AMRFinderPlus": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/s41598-021-91456-0",
+    "titulo": "AMRFinderPlus and the Reference Gene Catalog facilitate examination of the genomic links among antimicrobial resistance, stress response, and virulence",
+    "autor1": "Feldgarden",
+    "ano": 2021,
+    "periodico": "Scientific Reports",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "AMRFinderPlus and the Reference Gene Catalog facilitate examination of the genomic links among antimicrobial resistance, stress response, and virulence|Feldgarden|2021"
+   },
+   "repo_existe": true,
+   "versao": "amrfinder_v4.2.22",
+   "fonte": "GitHub (tag)"
+  },
+  "outras:Bactopia": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v4.1.0",
+   "fonte": "GitHub (tag)"
+  },
+  "outras:mlst": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v2.35.0",
+   "fonte": "GitHub (tag)"
+  },
+  "outras:Scanpy": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1186/s13059-017-1382-0",
+    "titulo": "SCANPY: large-scale single-cell gene expression data analysis",
+    "autor1": "Wolf",
+    "ano": 2018,
+    "periodico": "Genome Biology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "SCANPY: large-scale single-cell gene expression data analysis|Wolf|2018"
+   },
+   "repo_existe": true,
+   "versao": "1.13.1",
+   "fonte": "GitHub (tag)"
+  },
+  "outras:Seurat": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/s41587-023-01767-y",
+    "titulo": "Dictionary learning for integrative, multimodal and scalable single-cell analysis",
+    "autor1": "Hao",
+    "ano": 2024,
+    "periodico": "Nature Biotechnology",
+    "sim": 1.0,
+    "status": "ok",
+    "consulta": "Dictionary learning for integrative, multimodal and scalable single-cell analysis|Hao|2024"
+   },
+   "repo_existe": true,
+   "versao": "v6.0.1",
+   "fonte": "GitHub (tag)"
+  },
+  "outras:scvi-tools": {
+   "versao_em": "2026-12-23",
+   "artigo": {
+    "doi": "10.1038/s41587-021-01206-w",
+    "titulo": "A Python library for probabilistic analysis of single-cell omics data",
+    "autor1": "Gayoso",
+    "ano": 2022,
+    "periodico": "Nature Biotechnology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "A Python library for probabilistic analysis of single-cell omics data|Gayoso|2022"
+   },
+   "repo_existe": true,
+   "versao": "1.5.3",
+   "fonte": "GitHub (tag)"
+  },
+  "escrita:Zotero": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "10.0.10",
+   "fonte": "GitHub (tag)"
+  },
+  "escrita:Better BibTeX para Zotero": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "v9.0.81",
+   "fonte": "GitHub (tag)"
+  },
+  "escrita:Pandoc": {
+   "versao_em": "2026-12-23",
+   "repo_existe": true,
+   "versao": "3.15",
+   "fonte": "GitHub (tag)"
+  },
+  "proteinas:SignalP 6.0": {
+   "artigo": {
+    "doi": "10.1038/s41587-021-01156-3",
+    "titulo": "SignalP 6.0 predicts all five types of signal peptides using protein language models",
+    "autor1": "Teufel",
+    "ano": 2022,
+    "periodico": "Nature Biotechnology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "SignalP 6.0 predicts all five types of signal peptides using protein language models|Teufel|2022"
+   }
+  },
+  "proteinas:DeepTMHMM": {
+   "artigo": {
+    "doi": "10.1101/2022.04.08.487609",
+    "titulo": "DeepTMHMM predicts alpha and beta transmembrane proteins using deep neural networks",
+    "autor1": "Hallgren",
+    "ano": 2022,
+    "periodico": "",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "DeepTMHMM predicts alpha and beta transmembrane proteins using deep neural networks|Hallgren|2022"
+   }
+  },
+  "proteinas:NetGPI": {
+   "artigo": {
+    "doi": "10.1016/j.crbiot.2021.01.001",
+    "titulo": "Prediction of GPI-anchored proteins with pointer neural networks",
+    "autor1": "Gíslason",
+    "ano": 2021,
+    "periodico": "Current Research in Biotechnology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Prediction of GPI-anchored proteins with pointer neural networks|Gíslason|2021"
+   }
+  },
+  "filogenia:iTOL": {
+   "artigo": {
+    "doi": "10.1093/nar/gkae268",
+    "titulo": "Interactive Tree of Life (iTOL) v6: recent updates to the phylogenetic tree display and annotation tool",
+    "autor1": "Letunic",
+    "ano": 2024,
+    "periodico": "Nucleic Acids Research",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Interactive Tree of Life (iTOL) v6: recent updates to the phylogenetic tree display and annotation tool|Letunic|2024"
+   }
+  },
+  "resistencia:ClaID": {
+   "artigo": {
+    "doi": "10.1128/spectrum.00634-22",
+    "titulo": "ClaID: a Rapid Method of Clade-Level Identification of the Multidrug Resistant Human Fungal Pathogen Candida auris",
+    "autor1": "Narayanan",
+    "ano": 2022,
+    "periodico": "Microbiology Spectrum",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "ClaID: a Rapid Method of Clade-Level Identification of the Multidrug Resistant Human Fungal Pathogen Candida auris|Narayanan|2022"
+   }
+  },
+  "expressao:Primer-BLAST": {
+   "artigo": {
+    "doi": "10.1186/1471-2105-13-134",
+    "titulo": "Primer-BLAST: A tool to design target-specific primers for polymerase chain reaction",
+    "autor1": "Ye",
+    "ano": 2012,
+    "periodico": "BMC Bioinformatics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Primer-BLAST: a tool to design target-specific primers for polymerase chain reaction|Ye|2012"
+   }
+  },
+  "expressao:MIQE (diretriz)": {
+   "artigo": {
+    "doi": "10.1373/clinchem.2008.112797",
+    "titulo": "The MIQE Guidelines: Minimum Information for Publication of Quantitative Real-Time PCR Experiments",
+    "autor1": "Bustin",
+    "ano": 2009,
+    "periodico": "Clinical Chemistry",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "The MIQE guidelines: minimum information for publication of quantitative real-time PCR experiments|Bustin|2009"
+   }
+  },
+  "expressao:Método 2^-ΔΔCt": {
+   "artigo": {
+    "doi": "10.1006/meth.2001.1262",
+    "titulo": "Analysis of Relative Gene Expression Data Using Real-Time Quantitative PCR and the 2−ΔΔCT Method",
+    "autor1": "Livak",
+    "ano": 2001,
+    "periodico": "Methods",
+    "sim": 0.93,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Analysis of relative gene expression data using real-time quantitative PCR and the 2(-Delta Delta C(T)) Method|Livak|2001"
+   }
+  },
+  "expressao:geNorm": {
+   "artigo": {
+    "doi": "10.1186/gb-2002-3-7-research0034",
+    "titulo": "Accurate normalization of real-time quantitative RT-PCR data by geometric averaging of multiple internal control genes",
+    "autor1": "Vandesompele",
+    "ano": 2002,
+    "periodico": "Genome Biology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Accurate normalization of real-time quantitative RT-PCR data by geometric averaging of multiple internal control genes|Vandesompele|2002"
+   }
+  },
+  "expressao:NormFinder": {
+   "artigo": {
+    "doi": "10.1158/0008-5472.can-04-0496",
+    "titulo": "Normalization of Real-Time Quantitative Reverse Transcription-PCR Data: A Model-Based Variance Estimation Approach to Identify Genes Suited for Normalization, Applied to Bladder and Colon Cancer Data Sets",
+    "autor1": "Andersen",
+    "ano": 2004,
+    "periodico": "Cancer Research",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Normalization of real-time quantitative reverse transcription-PCR data: a model-based variance estimation approach to identify genes suited for normalization, applied to bladder and colon cancer data sets|Andersen|2004"
+   }
+  },
+  "estrutural:AlphaFold Protein Structure Database": {
+   "artigo": {
+    "doi": "10.1093/nar/gkad1011",
+    "titulo": "AlphaFold Protein Structure Database in 2024: providing structure coverage for over 214 million protein sequences",
+    "autor1": "Varadi",
+    "ano": 2024,
+    "periodico": "Nucleic Acids Research",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "AlphaFold Protein Structure Database in 2024: providing structure coverage for over 214 million protein sequences|Varadi|2024"
+   }
+  },
+  "estrutural:UCSF ChimeraX": {
+   "artigo": {
+    "doi": "10.1002/pro.3943",
+    "titulo": "<scp>UCSF ChimeraX</scp>\n                    : Structure visualization for researchers, educators, and developers",
+    "autor1": "Pettersen",
+    "ano": 2021,
+    "periodico": "Protein Science",
+    "sim": 0.951,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "UCSF ChimeraX: Structure visualization for researchers, educators, and developers|Pettersen|2021"
+   }
+  },
+  "estrutural:TCDB": {
+   "artigo": {
+    "doi": "10.1093/nar/gkaa1004",
+    "titulo": "The Transporter Classification Database (TCDB): 2021 update",
+    "autor1": "Saier",
+    "ano": 2021,
+    "periodico": "Nucleic Acids Research",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "The Transporter Classification Database (TCDB): 2021 update|Saier|2021"
+   }
+  },
+  "workflows:BioContainers": {
+   "artigo": {
+    "doi": "10.1093/bioinformatics/btx192",
+    "titulo": "BioContainers: an open-source and community-driven framework for software standardization",
+    "autor1": "da Veiga Leprevost",
+    "ano": 2017,
+    "periodico": "Bioinformatics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "BioContainers: an open-source and community-driven framework for software standardization|da Veiga Leprevost|2017"
+   }
+  },
+  "workflows:Galaxy": {
+   "artigo": {
+    "doi": "10.1093/nar/gkae410",
+    "titulo": "The Galaxy platform for accessible, reproducible, and collaborative data analyses: 2024 update",
+    "autor1": "",
+    "ano": 2024,
+    "periodico": "Nucleic Acids Research",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "The Galaxy platform for accessible, reproducible, and collaborative data analyses: 2024 update||2024"
+   }
+  },
+  "consumo:Michigan Imputation Server": {
+   "artigo": {
+    "doi": "10.1038/ng.3656",
+    "titulo": "Next-generation genotype imputation service and methods",
+    "autor1": "Das",
+    "ano": 2016,
+    "periodico": "Nature Genetics",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Next-generation genotype imputation service and methods|Das|2016"
+   }
+  },
+  "consumo:ClinVar": {
+   "artigo": {
+    "doi": "10.1093/nar/gkz972",
+    "titulo": "ClinVar: improvements to accessing data",
+    "autor1": "Landrum",
+    "ano": 2020,
+    "periodico": "Nucleic Acids Research",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "ClinVar: improvements to accessing data|Landrum|2020"
+   }
+  },
+  "consumo:gnomAD": {
+   "artigo": {
+    "doi": "10.1038/s41586-020-2308-7",
+    "titulo": "The mutational constraint spectrum quantified from variation in 141,456 humans",
+    "autor1": "Karczewski",
+    "ano": 2020,
+    "periodico": "Nature",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "The mutational constraint spectrum quantified from variation in 141,456 humans|Karczewski|2020"
+   }
+  },
+  "bancos:FungiDB": {
+   "artigo": {
+    "doi": "10.3390/jof4010039",
+    "titulo": "FungiDB: An Integrated Bioinformatic Resource for Fungi and Oomycetes",
+    "autor1": "Basenko",
+    "ano": 2018,
+    "periodico": "Journal of Fungi",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "FungiDB: An Integrated Bioinformatic Resource for Fungi and Oomycetes|Basenko|2018"
+   }
+  },
+  "bancos:Candida Genome Database (CGD)": {
+   "artigo": {
+    "doi": "10.1093/nar/gkw924",
+    "titulo": "The<i>Candida</i>Genome Database (CGD): incorporation of Assembly 22, systematic identifiers and visualization of high throughput sequencing data",
+    "autor1": "Skrzypek",
+    "ano": 2017,
+    "periodico": "Nucleic Acids Research",
+    "sim": 0.986,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "The Candida Genome Database (CGD): incorporation of Assembly 22, systematic identifiers and visualization of high throughput sequencing data|Skrzypek|2017"
+   }
+  },
+  "bancos:JGI MycoCosm": {
+   "artigo": {
+    "doi": "10.1093/nar/gkt1183",
+    "titulo": "MycoCosm portal: gearing up for 1000 fungal genomes",
+    "autor1": "Grigoriev",
+    "ano": 2014,
+    "periodico": "Nucleic Acids Research",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "MycoCosm portal: gearing up for 1000 fungal genomes|Grigoriev|2014"
+   }
+  },
+  "bancos:PHI-base": {
+   "artigo": {
+    "doi": "10.1093/nar/gkab1037",
+    "titulo": "PHI-base in 2022: a multi-species phenotype database for Pathogen–Host Interactions",
+    "autor1": "Urban",
+    "ano": 2022,
+    "periodico": "Nucleic Acids Research",
+    "sim": 0.994,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "PHI-base in 2022: a multi-species phenotype database for Pathogen-Host Interactions|Urban|2022"
+   }
+  },
+  "bancos:NCBI Datasets": {
+   "artigo": {
+    "doi": "10.1038/s41597-024-03571-y",
+    "titulo": "Exploring and retrieving sequence and metadata for species across the tree of life with NCBI Datasets",
+    "autor1": "O’Leary",
+    "ano": 2024,
+    "periodico": "Scientific Data",
+    "sim": 1.0,
+    "status": "ok"
+   }
+  },
+  "bancos:UNITE": {
+   "artigo": {
+    "doi": "10.1093/nar/gkad1039",
+    "titulo": "The UNITE database for molecular identification and taxonomic communication of fungi and other eukaryotes: sequences, taxa and classifications reconsidered",
+    "autor1": "Abarenkov",
+    "ano": 2024,
+    "periodico": "Nucleic Acids Research",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "The UNITE database for molecular identification and taxonomic communication of fungi and other eukaryotes: sequences, taxa and classifications reconsidered|Abarenkov|2024"
+   }
+  },
+  "escrita:PRISMA 2020 (diretriz)": {
+   "artigo": {
+    "doi": "10.1136/bmj.n71",
+    "titulo": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+    "autor1": "Page",
+    "ano": 2021,
+    "periodico": "BMJ",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews|Page|2021"
+   }
+  },
+  "escrita:SANRA (escala)": {
+   "artigo": {
+    "doi": "10.1186/s41073-019-0064-8",
+    "titulo": "SANRA—a scale for the quality assessment of narrative review articles",
+    "autor1": "Baethge",
+    "ano": 2019,
+    "periodico": "Research Integrity and Peer Review",
+    "sim": 0.993,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "SANRA - a scale for the quality assessment of narrative review articles|Baethge|2019"
+   }
+  },
+  "brasil:ABraOM": {
+   "artigo": {
+    "doi": "10.1038/s41467-022-28648-3",
+    "titulo": "Whole-genome sequencing of 1,171 elderly admixed individuals from Brazil",
+    "autor1": "Naslavsky",
+    "ano": 2022,
+    "periodico": "Nature Communications",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Whole-genome sequencing of 1,171 elderly admixed individuals from Brazil|Naslavsky|2022"
+   }
+  },
+  "leituras:0": {
+   "artigo": {
+    "doi": "10.1093/cid/ciw691",
+    "titulo": "Simultaneous Emergence of Multidrug-Resistant\n                    <i>Candida auris</i>\n                    on 3 Continents Confirmed by Whole-Genome Sequencing and Epidemiological Analyses",
+    "autor1": "Lockhart",
+    "ano": 2017,
+    "periodico": "Clinical Infectious Diseases",
+    "sim": 0.986,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Simultaneous Emergence of Multidrug-Resistant Candida auris on 3 Continents Confirmed by Whole-Genome Sequencing and Epidemiological Analyses|Lockhart|2017"
+   }
+  },
+  "leituras:1": {
+   "artigo": {
+    "doi": "10.1038/s41467-018-07779-6",
+    "titulo": "Genomic insights into multidrug-resistance, mating and virulence in Candida auris and related emerging species",
+    "autor1": "Muñoz",
+    "ano": 2018,
+    "periodico": "Nature Communications",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Genomic insights into multidrug-resistance, mating and virulence in Candida auris and related emerging species|Muñoz|2018"
+   }
+  },
+  "leituras:2": {
+   "artigo": {
+    "doi": "10.1128/mbio.03364-19",
+    "titulo": "Tracing the Evolutionary History and Global Expansion of Candida auris Using Population Genomic Analyses",
+    "autor1": "Chow",
+    "ano": 2020,
+    "periodico": "mBio",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Tracing the Evolutionary History and Global Expansion of Candida auris Using Population Genomic Analyses|Chow|2020"
+   }
+  },
+  "leituras:3": {
+   "artigo": {
+    "doi": "10.1093/genetics/iyab029",
+    "titulo": "Clade-specific chromosomal rearrangements and loss of subtelomeric adhesins in\n                    <i>Candida auris</i>",
+    "autor1": "Muñoz",
+    "ano": 2021,
+    "periodico": "Genetics",
+    "sim": 0.979,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Clade-specific chromosomal rearrangements and loss of subtelomeric adhesins in Candida auris|Muñoz|2021"
+   }
+  },
+  "leituras:4": {
+   "artigo": {
+    "doi": "10.1099/mgen.0.000979",
+    "titulo": "Comparing genomic variant identification protocols for Candida auris",
+    "autor1": "Li",
+    "ano": 2023,
+    "periodico": "Microbial Genomics",
+    "sim": 1.0,
+    "status": "ok"
+   }
+  },
+  "leituras:5": {
+   "artigo": {
+    "doi": "10.3767/persoonia.2024.52.02",
+    "titulo": "Phylogenomic analysis of the\n                    <i>Candida auris- Candida haemuli</i>\n                    clade and related taxa in the\n                    <i>Metschnikowiaceae,</i>\n                    and proposal of thirteen new genera, fifty-five new combinations and nine new species",
+    "autor1": "Liu",
+    "ano": 2024,
+    "periodico": "Persoonia - Molecular Phylogeny and Evolution of Fungi",
+    "sim": 0.977,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "Phylogenomic analysis of the Candida auris-Candida haemulonii clade and related taxa in the Metschnikowiaceae, and proposal of thirteen new genera, fifty-five new combinations and nine new species|Liu|2024"
+   }
+  },
+  "leituras:6": {
+   "artigo": {
+    "doi": "10.1038/s41579-023-00861-x",
+    "titulo": "The WHO fungal priority pathogens list as a game-changer",
+    "autor1": "Fisher",
+    "ano": 2023,
+    "periodico": "Nature Reviews Microbiology",
+    "sim": 1.0,
+    "doi_fixo": true,
+    "status": "ok",
+    "consulta": "The WHO fungal priority pathogens list as a game-changer|Fisher|2023"
+   }
+  },
+  "leituras:7": {
+   "artigo": {
+    "doi": "10.3201/eid3205.250760",
+    "titulo": "Updated Genomic Epidemiologic Description of\n                    <i>Candida (Candidozyma) auris</i>\n                    , United States",
+    "autor1": "Parnell",
+    "ano": 2026,
+    "periodico": "Emerging Infectious Diseases",
+    "sim": 0.977,
+    "status": "ok"
+   }
+  }
+ }
+}

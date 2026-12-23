@@ -1,0 +1,29 @@
+name: Atualizar versões e DOIs
+
+# Executa no dia 1 de cada mês e sob demanda. Reescreve data/resolvido.json e README.md
+# e faz o commit apenas se algo mudou. (Fluxo ainda não testado no GitHub Actions.)
+on:
+  schedule:
+    - cron: "17 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - run: python3 scripts/atualizar_dados.py
+      - run: python3 scripts/gerar_readme.py
+      - name: Commit se houver mudanças
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "chore: atualiza versões e DOIs" && git push)

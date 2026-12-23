@@ -1,0 +1,304 @@
+# Fonte única da lista. O README.md é GERADO a partir deste arquivo por scripts/gerar_readme.py.
+#
+# Campos de cada entrada:
+#   n  nome                              (obrigatório)
+#   d  descrição curta em português      (obrigatório)
+#   r  repositório GitHub "dono/repo"    (versão e existência checadas por scripts/atualizar_dados.py)
+#   u  URL quando não há repositório GitHub (site, base de dados, GitLab etc.)
+#   c  nome do pacote no Bioconda        (versão de reserva quando o GitHub não tem tags úteis)
+#   y  nome do pacote no PyPI            (versão de reserva)
+#   p  artigo: "Título|Sobrenome do 1º autor|Ano"  (DOI é buscado e conferido no Crossref)
+#   doi  DOI que você já conhece: o script só o aceita se o Crossref confirmar título e 1º autor
+#   tag  regex para escolher as tags do GitHub (quando o repositório mistura esquemas de versão)
+#   nota aviso importante de uso (ex.: "só para procariotos")
+
+secoes:
+  - id: qc
+    titulo: "Qualidade de reads e perfil de k-mers"
+    intro: "Primeira etapa de qualquer projeto de sequenciamento: limpar, medir e conhecer o que chegou do sequenciador."
+    itens:
+      - {n: fastp, r: OpenGene/fastp, d: "Filtragem, trimagem de adaptadores e relatório HTML em uma só passada, para reads curtos.", p: "fastp: an ultra-fast all-in-one FASTQ preprocessor|Chen|2018"}
+      - {n: FastQC, r: s-andrews/FastQC, d: "Relatório visual de qualidade por amostra; ponto de partida clássico."}
+      - {n: MultiQC, r: MultiQC/MultiQC, y: multiqc, d: "Agrega os relatórios de dezenas de ferramentas e amostras em uma página.", p: "MultiQC: summarize analysis results for multiple tools and samples in a single report|Ewels|2016"}
+      - {n: SeqKit, r: shenwei356/seqkit, d: "Canivete suíço para FASTA/FASTQ: estatísticas, filtros, amostragem e conversões.", p: "SeqKit: A Cross-Platform and Ultrafast Toolkit for FASTA/Q File Manipulation|Shen|2016"}
+      - {n: NanoPlot / NanoPack, r: wdecoster/NanoPlot, d: "Gráficos e estatísticas de qualidade e comprimento para reads Nanopore.", p: "NanoPack: visualizing and processing long-read sequencing data|De Coster|2018"}
+      - {n: Filtlong, r: rrwick/Filtlong, d: "Filtra reads longos por qualidade e comprimento, podendo usar reads curtos como referência."}
+      - {n: Kraken 2, r: DerrickWood/kraken2, d: "Classificação taxonômica rápida de reads; útil para detectar contaminação antes da montagem.", p: "Improved metagenomic analysis with Kraken 2|Wood|2019"}
+      - {n: Bracken, r: jenniferlu717/Bracken, d: "Reestima abundâncias de espécies a partir da saída do Kraken 2.", p: "Bracken: estimating species abundance in metagenomics data|Lu|2017"}
+      - {n: Jellyfish, r: gmarcais/Jellyfish, d: "Contagem rápida de k-mers, base para estimar tamanho de genoma e heterozigose.", p: "A fast, lock-free approach for efficient parallel counting of occurrences of k-mers|Marçais|2011"}
+      - {n: GenomeScope 2.0, r: tbenavi1/genomescope2.0, d: "Estima tamanho, ploidia e heterozigose do genoma a partir do histograma de k-mers.", p: "GenomeScope 2.0 and Smudgeplot for reference-free profiling of polyploid genomes|Ranallo-Benavidez|2020"}
+
+  - id: montagem
+    titulo: "Montagem, polimento e scaffolding"
+    intro: "De reads a contigs. Para fungos haploides de ~12 Mb, como a *C. auris*, a combinação long reads + polimento com reads curtos costuma dar montagens quase completas."
+    itens:
+      - {n: Dorado, r: nanoporetech/dorado, d: "Basecaller oficial da Oxford Nanopore, com modelos de alta precisão."}
+      - {n: Flye, r: mikolmogorov/Flye, d: "Montador de long reads (Nanopore/PacBio) baseado em grafos de repetições.", p: "Assembly of long, error-prone reads using repeat graphs|Kolmogorov|2019"}
+      - {n: NextDenovo, r: Nextomics/NextDenovo, d: "Correção de erros e montagem de long reads ruidosos.", p: "NextDenovo: an efficient error correction and accurate assembly tool for noisy long reads|Hu|2024"}
+      - {n: Canu, r: marbl/canu, d: "Montador de long reads com correção adaptativa por k-mers.", p: "Canu: scalable and accurate long-read assembly via adaptive k-mer weighting and repeat separation|Koren|2017"}
+      - {n: hifiasm, r: chhylp123/hifiasm, tag: '^\d+\.\d+', d: "Montador de reads PacBio HiFi com resolução de haplótipos.", p: "Haplotype-resolved de novo assembly using phased assembly graphs with hifiasm|Cheng|2021"}
+      - {n: SPAdes, r: ablab/spades, d: "Montador de reads curtos; também faz montagem híbrida com long reads.", p: "SPAdes: a new genome assembly algorithm and its applications to single-cell sequencing|Bankevich|2012"}
+      - {n: Medaka, r: nanoporetech/medaka, d: "Polimento de montagens Nanopore e chamada de variantes com redes neurais."}
+      - {n: Racon, r: lbcb-sci/racon, d: "Consenso rápido para polir montagens de long reads.", p: "Fast and accurate de novo genome assembly from long uncorrected reads|Vaser|2017"}
+      - {n: Pilon, r: broadinstitute/pilon, d: "Polimento de montagem com reads curtos e detecção de variantes.", p: "Pilon: an integrated tool for comprehensive microbial variant detection and genome assembly improvement|Walker|2014"}
+      - {n: Polypolish, r: rrwick/Polypolish, d: "Polimento com reads curtos que considera alinhamentos múltiplos, reduzindo erros em repetições.", p: "Polypolish: Short-read polishing of long-read bacterial genome assemblies|Wick|2022"}
+      - {n: NextPolish, r: Nextomics/NextPolish, d: "Polimento com reads curtos e/ou longos.", p: "NextPolish: a fast and efficient genome polishing tool for long-read assembly|Hu|2020"}
+      - {n: RagTag, r: malonge/RagTag, d: "Ordena, orienta e corrige contigs usando uma referência (scaffolding guiado por homologia).", p: "Automated assembly scaffolding using RagTag elevates a new tomato system for high-throughput genome editing|Alonge|2022"}
+      - {n: minimap2, r: lh3/minimap2, tag: '^v2\.', d: "Alinhador versátil para reads longos, montagens e genomas inteiros.", p: "Minimap2: pairwise alignment for nucleotide sequences|Li|2018"}
+      - {n: BWA-MEM2, r: bwa-mem2/bwa-mem2, d: "Versão mais rápida do BWA-MEM para reads curtos."}
+      - {n: SAMtools, r: samtools/samtools, d: "Manipulação de SAM/BAM/CRAM: ordenar, indexar, filtrar, estatísticas.", p: "Twelve years of SAMtools and BCFtools|Danecek|2021"}
+
+  - id: qualidade_montagem
+    titulo: "Qualidade, completude e contaminação de montagens"
+    intro: "Uma montagem só vale o quanto você consegue demonstrar sobre ela."
+    itens:
+      - {n: QUAST, r: ablab/quast, d: "Métricas de contiguidade (N50, nº de contigs) e comparação com referência.", p: "QUAST: quality assessment tool for genome assemblies|Gurevich|2013"}
+      - {n: BUSCO, u: "https://gitlab.com/ezlab/busco", c: busco, d: "Completude por genes ortólogos de cópia única (use o lineage fúngico adequado).", p: "BUSCO Update: Novel and Streamlined Workflows along with Broader and Deeper Phylogenetic Coverage for Scoring of Eukaryotic, Prokaryotic, and Viral Genomes|Manni|2021"}
+      - {n: compleasm, r: huangnengCSU/compleasm, d: "Reimplementação mais rápida da lógica do BUSCO.", p: "compleasm: a faster and more accurate reimplementation of BUSCO|Huang|2023"}
+      - {n: Merqury, r: marbl/merqury, d: "Qualidade e completude sem referência, usando k-mers de reads.", p: "Merqury: reference-free quality, completeness, and phasing assessment for genome assemblies|Rhie|2020"}
+      - {n: FCS (FCS-GX), r: ncbi/fcs, d: "Triagem de contaminação estrangeira exigida pelo NCBI antes do depósito de montagens.", p: "Rapid and sensitive detection of genome contamination at scale with FCS-GX|Astashyn|2024"}
+      - {n: OMArk, r: DessimozLab/OMArk, d: "Avalia a qualidade do proteoma anotado (completude, consistência taxonômica e contaminação).", p: "Quality assessment of gene repertoire annotations with OMArk|Nevers|2025"}
+      - {n: pyani-plus, r: pyani-plus/pyani-plus, d: "Identidade nucleotídica média (ANI) entre genomas; sucessor do pyani."}
+      - {n: skani, r: bluenote-1577/skani, d: "ANI aproximado muito rápido, mesmo com montagens incompletas.", p: "Fast and robust metagenomic sequence comparison through sparse chaining with skani|Shaw|2023"}
+      - {n: Mash, r: marbl/Mash, d: "Distância genômica por MinHash, ótima para triagem e agrupamento inicial.", p: "Mash: fast genome and metagenome distance estimation using MinHash|Ondov|2016"}
+
+  - id: anotacao
+    titulo: "Anotação estrutural e funcional (eucariotos)"
+    intro: "Fungos exigem anotadores eucarióticos, com íntrons e modelos gênicos próprios. Prokka e Bakta são para procariotos."
+    itens:
+      - {n: Funannotate, r: nextgenusfs/funannotate, d: "Pipeline completo de anotação de genomas fúngicos (predição, evidências de RNA-seq, funcional).", nota: "Sem artigo revisado por pares específico; consulte a página do projeto para a forma de citação recomendada."}
+      - {n: BRAKER3, r: Gaius-Augustus/BRAKER, d: "Predição gênica automática com evidência de RNA-seq e proteínas (GeneMark + AUGUSTUS).", p: "BRAKER3: Fully automated genome annotation using RNA-seq and protein evidence with GeneMark-ETP, AUGUSTUS, and TSEBRA|Gabriel|2024"}
+      - {n: AUGUSTUS, r: Gaius-Augustus/Augustus, d: "Preditor de genes ab initio com modelos treináveis por espécie."}
+      - {n: Liftoff, r: agshumate/Liftoff, d: "Transfere anotação de uma referência para outra montagem da mesma espécie ou espécie próxima.", p: "Liftoff: accurate mapping of gene annotations|Shumate|2021"}
+      - {n: AGAT, r: NBISweden/AGAT, d: "Validação, correção e conversão de arquivos GFF/GTF.", nota: "Sem artigo revisado por pares específico; consulte a página do projeto para a forma de citação recomendada."}
+      - {n: eggNOG-mapper, r: eggnogdb/eggnog-mapper, d: "Anotação funcional (COG, GO, KEGG, Pfam) por ortologia.", p: "eggNOG-mapper v2: Functional Annotation, Orthology Assignments, and Domain Prediction at the Metagenomic Scale|Cantalapiedra|2021"}
+      - {n: InterProScan, r: ebi-pf-team/interproscan, tag: '^$', c: interproscan, d: "Domínios e famílias proteicas em vários bancos (Pfam, PANTHER etc.).", p: "InterProScan 5: genome-scale protein function classification|Jones|2014"}
+      - {n: DIAMOND, r: bbuchfink/diamond, d: "Alinhador de proteínas tão sensível quanto o BLAST, muito mais rápido.", p: "Sensitive protein alignments at tree-of-life scale using DIAMOND|Buchfink|2021"}
+      - {n: HMMER, r: EddyRivasLab/hmmer, c: hmmer, d: "Buscas por perfis HMM; base do Pfam e de dezenas de anotadores.", p: "Accelerated Profile HMM Searches|Eddy|2011"}
+      - {n: RepeatModeler2, r: Dfam-consortium/RepeatModeler, d: "Descoberta de novo de famílias de elementos transponíveis.", p: "RepeatModeler2 for automated genomic discovery of transposable element families|Flynn|2020"}
+      - {n: RepeatMasker, r: Dfam-consortium/RepeatMasker, d: "Mascaramento de repetições e TEs antes da predição gênica."}
+      - {n: EarlGrey, r: TobyBaril/EarlGrey, d: "Pipeline automatizado de anotação de elementos transponíveis.", p: "Earl Grey: A Fully Automated User-Friendly Transposable Element Annotation and Analysis Pipeline|Baril|2024"}
+      - {n: tRNAscan-SE, r: UCSC-LoweLab/tRNAscan-SE, d: "Detecção e classificação de genes de tRNA.", p: "tRNAscan-SE 2.0: improved detection and functional classification of transfer RNA genes|Chan|2021"}
+      - {n: Infernal, r: EddyRivasLab/infernal, c: infernal, d: "Busca de RNAs não codificantes por modelos de covariância (Rfam).", p: "Infernal 1.1: 100-fold faster RNA homology searches|Nawrocki|2013"}
+      - {n: antiSMASH, r: antismash/antismash, d: "Detecção de clusters de metabólitos secundários, inclusive em fungos.", p: "antiSMASH 8.0: extended gene cluster detection capabilities and analyses of chemistry, enzymology, and regulation|Blin|2025"}
+      - {n: dbCAN3 (run_dbcan), r: bcb-unl/run_dbcan, d: "Anotação de enzimas ativas em carboidratos (CAZymes).", p: "dbCAN3: automated carbohydrate-active enzyme and substrate annotation|Zheng|2023"}
+
+  - id: proteinas
+    titulo: "Predição de propriedades de proteínas (secretoma, adesinas, transportadores)"
+    intro: "Ferramentas web ou de licença acadêmica; úteis para virulência e superfície celular. Verifique sempre os termos de uso."
+    itens:
+      - {n: SignalP 6.0, u: "https://services.healthtech.dtu.dk/services/SignalP-6.0/", d: "Predição dos cinco tipos de peptídeo-sinal.", p: "SignalP 6.0 predicts all five types of signal peptides using protein language models|Teufel|2022"}
+      - {n: DeepTMHMM, u: "https://dtu.biolib.com/DeepTMHMM", d: "Topologia de proteínas transmembrana (alfa-hélice e beta-barril).", p: "DeepTMHMM predicts alpha and beta transmembrane proteins using deep neural networks|Hallgren|2022"}
+      - {n: NetGPI, u: "https://services.healthtech.dtu.dk/services/NetGPI-1.1/", d: "Predição de proteínas ancoradas por GPI, importantes em adesinas de parede celular.", p: "Prediction of GPI-anchored proteins with pointer neural networks|Gíslason|2021"}
+
+  - id: comparativa
+    titulo: "Genômica comparativa, sintenia e pangenoma"
+    intro: "Do genoma de referência ao pangenoma: ortologia, sintenia, variação estrutural e associação genótipo-fenótipo."
+    itens:
+      - {n: OrthoFinder, r: davidemms/OrthoFinder, d: "Inferência de ortogrupos e árvores de genes/espécies; base para matriz presença/ausência.", p: "OrthoFinder: phylogenetic orthology inference for comparative genomics|Emms|2019"}
+      - {n: GENESPACE, r: jtlovell/GENESPACE, d: "Sintenia e riparian plots entre muitos genomas, integrado ao OrthoFinder.", p: "GENESPACE tracks regions of interest and gene copy number variation across multiple genomes|Lovell|2022"}
+      - {n: CAFE 5, r: hahnlab/CAFE5, d: "Expansão e contração de famílias gênicas ao longo de uma filogenia.", p: "CAFE 5 models variation in evolutionary rates among gene families|Mendes|2020"}
+      - {n: ntSynt, r: bcgsc/ntSynt, d: "Blocos de sintenia entre vários genomas sem alinhamento, por grafo de minimizers.", p: "ntSynt: multi-genome synteny detection using minimizer graph mappings|Coombe|2025"}
+      - {n: MCScanX, r: wyp1125/MCScanX, d: "Detecção de colinearidade e sintenia gênica.", p: "MCScanX: a toolkit for detection and evolutionary analysis of gene synteny and collinearity|Wang|2012"}
+      - {n: SyRI, r: schneebergerlab/syri, d: "Rearranjos e diferenças locais entre dois genomas completos.", p: "SyRI: finding genomic rearrangements and local sequence differences from whole-genome assemblies|Goel|2019"}
+      - {n: MUMmer4, r: mummer4/mummer, d: "Alinhamento rápido de genomas inteiros e dot plots.", p: "MUMmer4: A fast and versatile genome alignment system|Marçais|2018"}
+      - {n: Minigraph-Cactus, r: ComparativeGenomicsToolkit/cactus, d: "Constrói grafos de pangenoma a partir de montagens, com alinhamento genômico completo.", p: "Pangenome graph construction from genome alignments with Minigraph-Cactus|Hickey|2024", doi: "10.1038/s41587-023-01793-w"}
+      - {n: PGGB, r: pangenome/pggb, d: "Grafos de pangenoma sem referência a partir de montagens.", p: "Building pangenome graphs|Garrison|2024", doi: "10.1038/s41592-024-02430-3"}
+      - {n: minigraph, r: lh3/minigraph, tag: '^v0\.\d', d: "Grafos de pangenoma centrados em variação estrutural.", p: "The design and construction of reference pangenome graphs with minigraph|Li|2020"}
+      - {n: vg, r: vgteam/vg, tag: '^v\d', d: "Ferramentas para grafos de variação: mapeamento, genotipagem e chamada de variantes.", p: "Variation graph toolkit improves read mapping by representing genetic variation in the reference|Garrison|2018"}
+      - {n: nf-core/pangenome, r: nf-core/pangenome, d: "Workflow Nextflow para construção de grafos de pangenoma."}
+      - {n: Scoary2, r: MrTomRod/scoary-2, d: "Associa traços (fenótipos ou outras ômicas) à presença/ausência de genes no pangenoma.", p: "Scoary2: rapid association of phenotypic multi-omics data with microbial pan-genomes|Roder|2024"}
+      - {n: pyseer, r: mgalardini/pyseer, d: "Estudos de associação no pangenoma (k-mers, genes, SNPs), com correção de estrutura populacional.", p: "pyseer: a comprehensive tool for microbial pangenome-wide association studies|Lees|2018"}
+      - {n: treeWAS, r: caitiecollins/treeWAS, d: "GWAS que usa a filogenia para controlar a estrutura clonal.", p: "A phylogenetic method to perform genome-wide association studies in microbes that accounts for population structure and recombination|Collins|2018"}
+      - {n: phytools, r: liamrevell/phytools, tag: '^$', d: "Métodos filogenéticos comparativos em R, incluindo o teste de Pagel de evolução correlacionada.", p: "phytools: an R package for phylogenetic comparative biology (and other things)|Revell|2012"}
+
+  - id: variantes
+    titulo: "Variantes, SNPs e variação estrutural"
+    intro: "Em fungos haploides, cuidado com a ploidia nos parâmetros dos chamadores. Compare pipelines antes de fixar um."
+    itens:
+      - {n: MycoSNP, r: CDCgov/mycosnp-nf, d: "Workflow Nextflow do CDC para SNPs em fungos (preparo da referência, QC, alinhamento, chamada e filtros), usado na vigilância de *C. auris*.", p: "MycoSNP: A Portable Workflow for Performing Whole-Genome Sequencing Analysis of Candida auris|Bagal|2022"}
+      - {n: Snippy, r: tseemann/snippy, d: "Chamada rápida de SNPs e indels em haploides.", nota: "Pensado para bactérias; em fungos haploides compare com o MycoSNP."}
+      - {n: snp-dists, r: tseemann/snp-dists, d: "Matriz de distâncias de SNPs a partir de um alinhamento."}
+      - {n: SNP-sites, r: sanger-pathogens/snp-sites, d: "Extrai sítios variáveis de alinhamentos multi-FASTA.", p: "SNP-sites: rapid efficient extraction of SNPs from multi-FASTA alignments|Page|2016"}
+      - {n: GATK, r: broadinstitute/gatk, d: "Padrão da indústria para chamada de variantes; base de vários pipelines de fungos.", p: "The Genome Analysis Toolkit: a MapReduce framework for analyzing next-generation DNA sequencing data|McKenna|2010"}
+      - {n: bcftools, r: samtools/bcftools, tag: '^\d+\.\d+$', d: "Chamada, filtragem e manipulação de VCF/BCF.", p: "Twelve years of SAMtools and BCFtools|Danecek|2021"}
+      - {n: FreeBayes, r: freebayes/freebayes, tag: '^v1\.', d: "Chamador bayesiano baseado em haplótipos."}
+      - {n: DeepVariant, r: google/deepvariant, d: "Chamada de SNPs e indels por aprendizado profundo.", p: "A universal SNP and small-indel variant caller using deep neural networks|Poplin|2018"}
+      - {n: Clair3, r: HKU-BAL/Clair3, d: "Chamada de variantes em long reads (Nanopore/PacBio).", p: "Symphonizing pileup and full-alignment for deep learning-based long-read variant calling|Zheng|2022"}
+      - {n: Sniffles2, r: fritzsedlazeck/Sniffles, d: "Variação estrutural a partir de long reads.", p: "Detection of mosaic and population-level structural variants with Sniffles2|Smolka|2024"}
+      - {n: cuteSV, r: tjiangHIT/cuteSV, d: "Variação estrutural em long reads, com boa sensibilidade em baixa cobertura.", p: "Long-read-based human genomic structural variation detection with cuteSV|Jiang|2020"}
+      - {n: Delly, r: dellytools/delly, d: "Variação estrutural por pares de reads e reads divididos.", p: "DELLY: structural variant discovery by integrated paired-end and split-read analysis|Rausch|2012"}
+      - {n: SnpEff, r: pcingola/SnpEff, d: "Anota o efeito de variantes (missense, stop etc.); aceita bancos de genomas fúngicos próprios.", p: "A program for annotating and predicting the effects of single nucleotide polymorphisms, SnpEff|Cingolani|2012"}
+      - {n: Ensembl VEP, r: Ensembl/ensembl-vep, tag: '^$', c: ensembl-vep, d: "Efeito de variantes em transcritos, proteínas e regiões regulatórias.", p: "The Ensembl Variant Effect Predictor|McLaren|2016"}
+      - {n: mosdepth, r: brentp/mosdepth, d: "Cobertura por posição, janela ou região, muito rápido.", p: "Mosdepth: quick coverage calculation for genomes and exomes|Pedersen|2018"}
+      - {n: Control-FREEC, r: BoevaLab/FREEC, d: "Número de cópias e aneuploidias a partir de profundidade de leitura.", p: "Control-FREEC: a tool for assessing copy number and allelic content using next-generation sequencing data|Boeva|2012"}
+      - {n: CNVpytor, r: abyzovlab/CNVpytor, d: "Variação de número de cópias por profundidade de leitura e desequilíbrio alélico.", p: "CNVpytor: a tool for copy number variation detection and analysis from read depth and allele imbalance in whole-genome sequencing|Suvakov|2021"}
+      - {n: Karyon, r: Gabaldonlab/karyon, d: "Diagnóstico de heterozigose, poliploidia e aneuploidia em montagens e reads.", p: "Karyon: a computational framework for the diagnosis of hybrids, aneuploids, and other non-standard architectures in genome assemblies|Naranjo-Ortiz|2022"}
+      - {n: pixy, r: ksamuk/pixy, d: "Estimativas corretas de π e dxy considerando sítios invariantes.", p: "pixy: Unbiased estimation of nucleotide diversity and divergence in the presence of missing data|Korunes|2021", doi: "10.1111/1755-0998.13326"}
+      - {n: scikit-allel, r: cggh/scikit-allel, y: scikit-allel, d: "Genética de populações em Python: frequências, PCA, estatísticas de seleção."}
+      - {n: vcf2phylip, r: edgardomortiz/vcf2phylip, d: "Converte VCF em alinhamentos PHYLIP/FASTA/NEXUS para filogenia."}
+
+  - id: filogenia
+    titulo: "Alinhamento múltiplo e filogenia"
+    itens:
+      - {n: MAFFT, u: "https://gitlab.com/sysimm/mafft", c: mafft, d: "Alinhamento múltiplo rápido e preciso.", p: "MAFFT Multiple Sequence Alignment Software Version 7: Improvements in Performance and Usability|Katoh|2013"}
+      - {n: trimAl, r: inab/trimal, d: "Remove regiões mal alinhadas antes da inferência filogenética.", p: "trimAl: a tool for automated alignment trimming in large-scale phylogenetic analyses|Capella-Gutiérrez|2009"}
+      - {n: ClipKIT, r: JLSteenwyk/ClipKIT, d: "Trimagem que preserva sítios parcimônia-informativos.", p: "ClipKIT: A multiple sequence alignment trimming software for accurate phylogenomic inference|Steenwyk|2020"}
+      - {n: IQ-TREE 2, r: iqtree/iqtree2, d: "Máxima verossimilhança com seleção automática de modelo (ModelFinder) e suporte ultrarrápido.", p: "IQ-TREE 2: New Models and Efficient Methods for Phylogenetic Inference in the Genomic Era|Minh|2020"}
+      - {n: RAxML-NG, r: amkozlov/raxml-ng, d: "Máxima verossimilhança escalável.", p: "RAxML-NG: a fast, scalable and user-friendly tool for maximum likelihood phylogenetic inference|Kozlov|2019"}
+      - {n: ASTRAL, r: smirarab/ASTRAL, tag: '^v\d', d: "Árvore de espécies a partir de árvores de genes (coalescente).", p: "ASTRAL-III: polynomial time species tree reconstruction from partially resolved gene trees|Zhang|2018"}
+      - {n: TreeTime, r: neherlab/treetime, d: "Datação e reconstrução de estados ancestrais por máxima verossimilhança.", p: "TreeTime: Maximum-likelihood phylodynamic analysis|Sagulenko|2018"}
+      - {n: BEAST 2, r: CompEvol/beast2, d: "Filodinâmica bayesiana e datação molecular.", p: "BEAST 2.5: An advanced software platform for Bayesian evolutionary analysis|Bouckaert|2019"}
+      - {n: Nextstrain Augur, r: nextstrain/augur, d: "Pipeline de filogenética aplicada à vigilância, com visualização no Auspice.", p: "Nextstrain: real-time tracking of pathogen evolution|Hadfield|2018"}
+      - {n: ggtree, r: YuLab-SMU/ggtree, c: bioconductor-ggtree, d: "Visualização e anotação de árvores em R/ggplot2.", p: "ggtree: an R package for visualization and annotation of phylogenetic trees with their covariates and other associated data|Yu|2017"}
+      - {n: iTOL, u: "https://itol.embl.de/", d: "Visualização interativa de árvores na web, com anotações em camadas.", p: "Interactive Tree of Life (iTOL) v6: recent updates to the phylogenetic tree display and annotation tool|Letunic|2024"}
+      - {n: ComplexHeatmap, r: jokergoo/ComplexHeatmap, tag: '^$', c: bioconductor-complexheatmap, d: "Mapas de calor complexos em R, bom para matrizes de genes × isolados com árvore ao lado.", p: "Complex heatmaps reveal patterns and correlations in multidimensional genomic data|Gu|2016"}
+
+  - id: resistencia
+    titulo: "Resistência antifúngica e vigilância de fungos"
+    intro: "Ferramentas e bancos feitos especificamente para fungos patogênicos."
+    itens:
+      - {n: ChroQueTas, r: nmquijada/ChroQueTas, d: "Rastreia mutações de resistência antifúngica em genomas fúngicos usando o FungAMR.", nota: "Descrito no artigo do FungAMR."}
+      - {n: FungAMR, r: Landrylab/FungAMR, u: "https://card.mcmaster.ca/fungamrhome", d: "Banco curado de mutações de resistência antifúngica, com nível de evidência por mutação; também consultável no CARD.", p: "FungAMR: a comprehensive database for investigating fungal mutations associated with antimicrobial resistance|Bédard|2025"}
+      - {n: FUNGAR, r: resgen-br/fungar, d: "Pipeline brasileiro que detecta substituições de resistência a partir de reads, usando DIAMOND e FungAMR.", nota: "Preprint (arXiv); confira se já foi publicado."}
+      - {n: TheiaEuk (Public Health Bioinformatics), r: theiagen/public_health_bioinformatics, d: "Workflows WDL para vigilância, incluindo o TheiaEuk, com tipagem de clado de *C. auris* e genes de resistência.", p: "TheiaEuk: a species-agnostic bioinformatics workflow for fungal genomic characterization|Ambrosio|2023"}
+      - {n: ClaID, u: "https://doi.org/10.1128/spectrum.00634-22", d: "Método de tipagem rápida de clado de *C. auris* por junções de DNA clado-específicas.", p: "ClaID: a Rapid Method of Clade-Level Identification of the Multidrug Resistant Human Fungal Pathogen Candida auris|Narayanan|2022"}
+      - {n: CDC FungiNet, u: "https://www.cdc.gov/fungal/data-research/", d: "Rede global de genômica de patógenos fúngicos para vigilância; reúne ferramentas e dados."}
+
+  - id: expressao
+    titulo: "Expressão gênica: RNA-seq e RT-qPCR"
+    itens:
+      - {n: nf-core/rnaseq, r: nf-core/rnaseq, d: "Workflow de RNA-seq padronizado, do FASTQ às contagens e ao relatório."}
+      - {n: STAR, r: alexdobin/STAR, d: "Alinhador de RNA-seq com suporte a junções de splicing.", p: "STAR: ultrafast universal RNA-seq aligner|Dobin|2013"}
+      - {n: HISAT2, r: DaehwanKimLab/hisat2, tag: '^v2\.', c: hisat2, d: "Alinhador de RNA-seq leve em memória.", p: "Graph-based genome alignment and genotyping with HISAT2 and HISAT-genotype|Kim|2019"}
+      - {n: Salmon, r: COMBINE-lab/salmon, d: "Quantificação rápida de transcritos por pseudoalinhamento.", p: "Salmon provides fast and bias-aware quantification of transcript expression|Patro|2017"}
+      - {n: kallisto, r: pachterlab/kallisto, d: "Quantificação de transcritos por pseudoalinhamento.", p: "Near-optimal probabilistic RNA-seq quantification|Bray|2016"}
+      - {n: featureCounts (Subread), r: ShiLab-Bioinformatics/subread, tag: '^$', c: subread, d: "Contagem de reads por gene a partir de BAM.", p: "featureCounts: an efficient general purpose program for assigning sequence reads to genomic features|Liao|2014"}
+      - {n: StringTie, r: gpertea/stringtie, d: "Montagem e quantificação de transcritos.", p: "StringTie enables improved reconstruction of a transcriptome from RNA-seq reads|Pertea|2015"}
+      - {n: DESeq2, r: thelovelab/DESeq2, c: bioconductor-deseq2, d: "Expressão diferencial com modelo binomial negativo.", p: "Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2|Love|2014"}
+      - {n: edgeR, u: "https://bioconductor.org/packages/edgeR/", c: bioconductor-edger, d: "Expressão diferencial; bom com poucas réplicas.", p: "edgeR: a Bioconductor package for differential expression analysis of digital gene expression data|Robinson|2010"}
+      - {n: limma, u: "https://bioconductor.org/packages/limma/", c: bioconductor-limma, d: "Modelos lineares para expressão (microarray e RNA-seq com voom).", p: "limma powers differential expression analyses for RNA-sequencing and microarray studies|Ritchie|2015"}
+      - {n: clusterProfiler, r: YuLab-SMU/clusterProfiler, c: bioconductor-clusterprofiler, d: "Enriquecimento funcional (GO, KEGG) com suporte a organismos não modelo.", p: "clusterProfiler 4.0: A universal enrichment tool for interpreting omics data|Wu|2021"}
+      - {n: fgsea, r: ctlab/fgsea, tag: '^$', c: bioconductor-fgsea, d: "GSEA rápido por pré-ranqueamento.", p: "Fast gene set enrichment analysis|Korotkevich|2016"}
+      - {n: Primer3, r: primer3-org/primer3, d: "Desenho de primers e sondas para PCR/qPCR.", p: "Primer3 - new capabilities and interfaces|Untergasser|2012"}
+      - {n: Primer-BLAST, u: "https://www.ncbi.nlm.nih.gov/tools/primer-blast/", d: "Desenho de primers com checagem de especificidade contra bancos do NCBI.", p: "Primer-BLAST: a tool to design target-specific primers for polymerase chain reaction|Ye|2012"}
+      - {n: "pcr (pacote R)", r: MahShaaban/pcr, d: "Análise de qPCR (ΔΔCt, curva-padrão) e testes estatísticos em R.", p: "pcr: an R package for quality assessment, analysis and testing of qPCR data|Ahmed|2018"}
+      - {n: "MIQE (diretriz)", d: "Informações mínimas para publicar experimentos de qPCR; checklist obrigatório de relatório.", p: "The MIQE guidelines: minimum information for publication of quantitative real-time PCR experiments|Bustin|2009"}
+      - {n: "Método 2^-ΔΔCt", d: "Referência clássica da quantificação relativa por qPCR.", p: "Analysis of relative gene expression data using real-time quantitative PCR and the 2(-Delta Delta C(T)) Method|Livak|2001"}
+      - {n: "geNorm", d: "Seleção de genes de referência por média geométrica.", p: "Accurate normalization of real-time quantitative RT-PCR data by geometric averaging of multiple internal control genes|Vandesompele|2002"}
+      - {n: "NormFinder", d: "Estabilidade de genes de referência por modelo de variância.", p: "Normalization of real-time quantitative reverse transcription-PCR data: a model-based variance estimation approach to identify genes suited for normalization, applied to bladder and colon cancer data sets|Andersen|2004"}
+
+  - id: estrutural
+    titulo: "Estrutura de proteínas, transportadores e docking"
+    intro: "Para interpretar mutações e bombas de efluxo. Distinga sempre estrutura experimental, modelo predito, docking e ensaio funcional."
+    itens:
+      - {n: AlphaFold 3, r: google-deepmind/alphafold3, d: "Predição de estruturas e complexos (proteína, ligante, ácidos nucleicos). Pesos sob termos de uso restritos.", p: "Accurate structure prediction of biomolecular interactions with AlphaFold 3|Abramson|2024", doi: "10.1038/s41586-024-07487-w"}
+      - {n: ColabFold, r: sokrypton/ColabFold, d: "AlphaFold2 acessível, com buscas MSA rápidas via MMseqs2.", p: "ColabFold: making protein folding accessible to all|Mirdita|2022"}
+      - {n: Boltz, r: jwohlwend/boltz, d: "Modelos abertos de predição de estruturas e de afinidade de ligação."}
+      - {n: Foldseek, r: steineggerlab/foldseek, d: "Busca de similaridade estrutural em escala de bancos inteiros.", p: "Fast and accurate protein structure search with Foldseek|van Kempen|2024"}
+      - {n: AlphaFold Protein Structure Database, u: "https://alphafold.ebi.ac.uk/", d: "Modelos pré-calculados do AlphaFold para milhões de proteínas, incluindo fungos.", p: "AlphaFold Protein Structure Database in 2024: providing structure coverage for over 214 million protein sequences|Varadi|2024"}
+      - {n: RCSB PDB, u: "https://www.rcsb.org/", d: "Estruturas experimentais (raios X, crio-EM, RMN)."}
+      - {n: AutoDock Vina, r: ccsb-scripps/AutoDock-Vina, d: "Docking molecular rápido.", p: "AutoDock Vina 1.2.0: New Docking Methods, Expanded Force Field, and Python Bindings|Eberhardt|2021"}
+      - {n: GROMACS, r: gromacs/gromacs, d: "Dinâmica molecular de alto desempenho.", p: "GROMACS: High performance molecular simulations through multi-level parallelism from laptops to supercomputers|Abraham|2015"}
+      - {n: PyMOL (código aberto), r: schrodinger/pymol-open-source, d: "Visualização e figuras de estruturas."}
+      - {n: UCSF ChimeraX, u: "https://www.cgl.ucsf.edu/chimerax/", d: "Visualização e análise de estruturas e mapas de crio-EM.", p: "UCSF ChimeraX: Structure visualization for researchers, educators, and developers|Pettersen|2021"}
+      - {n: TCDB, u: "https://tcdb.org/", d: "Classificação de transportadores (inclui famílias ABC e MFS ligadas ao efluxo de drogas).", p: "The Transporter Classification Database (TCDB): 2021 update|Saier|2021"}
+
+  - id: workflows
+    titulo: "Workflows, ambientes e reprodutibilidade"
+    itens:
+      - {n: Nextflow, r: nextflow-io/nextflow, d: "Linguagem e motor de workflows portáteis e escaláveis.", p: "Nextflow enables reproducible computational workflows|Di Tommaso|2017"}
+      - {n: nf-core, r: nf-core/tools, d: "Comunidade e ferramentas de workflows Nextflow curados.", p: "The nf-core framework for community-curated bioinformatics pipelines|Ewels|2020"}
+      - {n: Snakemake, r: snakemake/snakemake, d: "Workflows em Python com regras e dependências por arquivo.", p: "Sustainable data analysis with Snakemake|Mölder|2021"}
+      - {n: Bioconda, r: bioconda/bioconda-recipes, tag: '^$', d: "Canal do Conda com milhares de pacotes de bioinformática.", p: "Bioconda: sustainable and comprehensive software distribution for the life sciences|Grüning|2018"}
+      - {n: Mamba, r: mamba-org/mamba, tag: '^2\.\d+\.\d+$', d: "Resolvedor de pacotes do Conda, muito mais rápido."}
+      - {n: Pixi, r: prefix-dev/pixi, d: "Gerenciador de ambientes e pacotes com lockfile reprodutível."}
+      - {n: Apptainer, r: apptainer/apptainer, d: "Contêineres para HPC e servidores compartilhados, sem privilégio de administrador."}
+      - {n: BioContainers, u: "https://biocontainers.pro/", d: "Contêineres prontos de ferramentas de bioinformática.", p: "BioContainers: an open-source and community-driven framework for software standardization|da Veiga Leprevost|2017"}
+      - {n: Quarto, r: quarto-dev/quarto-cli, tag: '^v\d+\.\d+\.\d+$', d: "Relatórios, artigos e sites reprodutíveis com R, Python e Julia."}
+      - {n: WeasyPrint, r: Kozea/WeasyPrint, y: weasyprint, d: "Converte HTML/CSS em PDF; útil para relatórios gerados por pipeline."}
+      - {n: DVC, r: iterative/dvc, y: dvc, d: "Versionamento de dados e experimentos junto ao Git."}
+      - {n: Galaxy, u: "https://usegalaxy.org/", d: "Plataforma web para análises sem linha de comando.", p: "The Galaxy platform for accessible, reproducible, and collaborative data analyses: 2024 update||2024", doi: "10.1093/nar/gkae410"}
+
+  - id: consumo
+    titulo: "Genômica de consumo (Raw Data), ancestralidade e farmacogenética"
+    intro: "Arrays de genotipagem (23andMe, AncestryDNA, MyHeritage e similares) geram arquivos com centenas de milhares de SNPs. Aqui as ferramentas para tratar esses dados, com atenção a LGPD e ao caráter informativo (não clínico) dos resultados."
+    itens:
+      - {n: PLINK 2, r: chrchang/plink-ng, tag: '^$', c: plink2, d: "Manipulação, controle de qualidade e análise de genótipos em larga escala.", p: "Second-generation PLINK: rising to the challenge of larger and richer datasets|Chang|2015"}
+      - {n: CrossMap, r: liguowang/CrossMap, d: "Conversão de coordenadas entre versões do genoma (ex.: hg19 → hg38).", p: "CrossMap: versatile tool for coordinate conversion between genome assemblies|Zhao|2014"}
+      - {n: Beagle, u: "https://faculty.washington.edu/browning/beagle/beagle.html", c: beagle, d: "Faseamento e imputação de genótipos.", p: "Genotype imputation with millions of reference samples|Browning|2016"}
+      - {n: GLIMPSE, r: odelaneau/GLIMPSE, d: "Imputação e faseamento, inclusive para dados de baixa cobertura.", p: "Imputation of low-coverage sequencing data from 150,119 UK Biobank genomes|Rubinacci|2023"}
+      - {n: Minimac4, r: statgen/Minimac4, d: "Imputação de genótipos, usada pelo Michigan Imputation Server."}
+      - {n: Michigan Imputation Server, u: "https://imputationserver.sph.umich.edu/", d: "Imputação gratuita na web contra painéis de referência (confira os termos para dados de terceiros).", p: "Next-generation genotype imputation service and methods|Das|2016"}
+      - {n: ADMIXTURE, u: "https://dalexander.github.io/admixture/", c: admixture, d: "Estimativa de proporções de ancestralidade por máxima verossimilhança.", p: "Fast model-based estimation of ancestry in unrelated individuals|Alexander|2009"}
+      - {n: EIGENSOFT (smartpca), r: DReichLab/EIG, d: "PCA para estrutura populacional.", p: "Population structure and eigenanalysis|Patterson|2006"}
+      - {n: RFMix, r: slowkoni/rfmix, d: "Ancestralidade local ao longo do genoma.", p: "RFMix: a discriminative modeling approach for rapid and robust local-ancestry inference|Maples|2013"}
+      - {n: Gnomix, r: AI-sandbox/gnomix, d: "Inferência de ancestralidade local rápida e precisa, baseada em aprendizado de máquina."}
+      - {n: Yleaf, r: genid/Yleaf, d: "Haplogrupo do cromossomo Y a partir de dados de sequenciamento.", p: "Yleaf: Software for Human Y-Chromosomal Haplogroup Inference from Next Generation Sequencing Data|Ralf|2018"}
+      - {n: HaploGrep 3, r: genepi/haplogrep3, d: "Classificação de haplogrupos mitocondriais.", p: "Haplogrep 3 - an interactive haplogroup classification and analysis platform|Schönherr|2023"}
+      - {n: PharmCAT, r: PharmGKB/PharmCAT, d: "Extrai genótipos farmacogenéticos de VCF e gera anotação de acordo com diretrizes (CPIC).", p: "Pharmacogenomics Clinical Annotation Tool (PharmCAT)|Sangkuhl|2020"}
+      - {n: CPIC, u: "https://cpicpgx.org/", d: "Diretrizes clínicas de implementação em farmacogenética."}
+      - {n: PharmGKB, u: "https://www.pharmgkb.org/", d: "Base de conhecimento de farmacogenômica."}
+      - {n: ClinVar, u: "https://www.ncbi.nlm.nih.gov/clinvar/", d: "Relatos de significado clínico de variantes. Consulta informativa, não diagnóstica.", p: "ClinVar: improvements to accessing data|Landrum|2020"}
+      - {n: gnomAD, u: "https://gnomad.broadinstitute.org/", d: "Frequências alélicas em populações; lembre que a representação de latino-americanos é limitada.", p: "The mutational constraint spectrum quantified from variation in 141,456 humans|Karczewski|2020", doi: "10.1038/s41586-020-2308-7"}
+      - {n: PGS Catalog / pgsc_calc, r: PGScatalog/pgsc_calc, u: "https://www.pgscatalog.org/", d: "Catálogo de escores poligênicos e workflow para calculá-los.", p: "The Polygenic Score Catalog as an open database for reproducibility and systematic evaluation|Lambert|2021"}
+
+  - id: outras
+    titulo: "Outras áreas úteis: metagenômica, bactérias e célula única"
+    intro: "Fora do foco fúngico, mas frequentemente necessárias em um laboratório de genômica."
+    itens:
+      - {n: nf-core/mag, r: nf-core/mag, d: "Montagem e binning de metagenomas."}
+      - {n: MEGAHIT, r: voutcn/megahit, tag: '^v1\.', d: "Montador de metagenomas eficiente em memória.", p: "MEGAHIT: an ultra-fast single-node solution for large and complex metagenomics assembly via succinct de Bruijn graph|Li|2015"}
+      - {n: MetaPhlAn, r: biobakery/MetaPhlAn, d: "Perfil taxonômico de metagenomas por genes marcadores."}
+      - {n: Bakta, r: oschwengers/bakta, d: "Anotação padronizada de genomas bacterianos.", p: "Bakta: rapid and standardized annotation of bacterial genomes via alignment-free sequence identification|Schwengers|2021", nota: "Somente procariotos; não use em fungos."}
+      - {n: AMRFinderPlus, r: ncbi/amr, d: "Genes de resistência, estresse e virulência em bactérias.", p: "AMRFinderPlus and the Reference Gene Catalog facilitate examination of the genomic links among antimicrobial resistance, stress response, and virulence|Feldgarden|2021"}
+      - {n: Bactopia, r: bactopia/bactopia, d: "Pipeline Nextflow completo para genomas bacterianos."}
+      - {n: mlst, r: tseemann/mlst, d: "Tipagem MLST a partir de montagens bacterianas."}
+      - {n: Scanpy, r: scverse/scanpy, d: "Análise de RNA-seq de célula única em Python.", p: "SCANPY: large-scale single-cell gene expression data analysis|Wolf|2018"}
+      - {n: Seurat, r: satijalab/seurat, d: "Análise e integração de célula única em R.", p: "Dictionary learning for integrative, multimodal and scalable single-cell analysis|Hao|2024"}
+      - {n: scvi-tools, r: scverse/scvi-tools, d: "Modelos probabilísticos profundos para dados de célula única.", p: "A Python library for probabilistic analysis of single-cell omics data|Gayoso|2022"}
+
+  - id: bancos
+    titulo: "Bancos de dados e recursos fúngicos"
+    itens:
+      - {n: FungiDB, u: "https://fungidb.org/", d: "Genomas, anotações e dados ômicos de fungos e oomicetos.", p: "FungiDB: An Integrated Bioinformatic Resource for Fungi and Oomycetes|Basenko|2018"}
+      - {n: Candida Genome Database (CGD), u: "https://www.candidagenome.org/", d: "Curadoria de genes e fenótipos de espécies de *Candida*.", p: "The Candida Genome Database (CGD): incorporation of Assembly 22, systematic identifiers and visualization of high throughput sequencing data|Skrzypek|2017"}
+      - {n: JGI MycoCosm, u: "https://mycocosm.jgi.doe.gov/", d: "Portal de genômica fúngica do JGI, com milhares de genomas anotados.", p: "MycoCosm portal: gearing up for 1000 fungal genomes|Grigoriev|2014"}
+      - {n: PHI-base, u: "https://www.phi-base.org/", d: "Genes de patógenos e fenótipos de virulência verificados experimentalmente.", p: "PHI-base in 2022: a multi-species phenotype database for Pathogen-Host Interactions|Urban|2022"}
+      - {n: NCBI Datasets, u: "https://www.ncbi.nlm.nih.gov/datasets/", d: "Download de genomas, anotações e metadados por táxon, com linha de comando.", p: "Exploring and retrieving sequence and metadata for species across the tree of life with NCBI Datasets|O'Leary|2024"}
+      - {n: UNITE, u: "https://unite.ut.ee/", d: "Referência de regiões ITS para identificação molecular de fungos.", p: "The UNITE database for molecular identification and taxonomic communication of fungi and other eukaryotes: sequences, taxa and classifications reconsidered|Abarenkov|2024"}
+      - {n: MycoBank, u: "https://www.mycobank.org/", d: "Registro de nomes e nomenclatura de fungos."}
+      - {n: CARD, u: "https://card.mcmaster.ca/", d: "Banco de resistência antimicrobiana que hospeda o FungAMR."}
+
+  - id: escrita
+    titulo: "Escrita científica, revisão de literatura e referências"
+    itens:
+      - {n: Zotero, r: zotero/zotero, d: "Gerenciador de referências gratuito e de código aberto."}
+      - {n: Better BibTeX para Zotero, r: retorquere/zotero-better-bibtex, d: "Chaves de citação estáveis e exportação BibTeX para fluxos com Quarto e LaTeX."}
+      - {n: Pandoc, r: jgm/pandoc, tag: '^\d+\.\d+', d: "Conversão entre Markdown, DOCX, PDF e LaTeX, com citeproc."}
+      - {n: Crossref REST API, u: "https://api.crossref.org/", d: "Conferir DOI, título, ano e periódico de uma referência antes de citá-la."}
+      - {n: Retraction Watch Database, u: "https://retractiondatabase.org/", d: "Verifica se um artigo foi retratado."}
+      - {n: "PRISMA 2020 (diretriz)", d: "Relato de revisões sistemáticas.", p: "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews|Page|2021", doi: "10.1136/bmj.n71"}
+      - {n: "SANRA (escala)", d: "Escala de qualidade para revisões narrativas.", p: "SANRA - a scale for the quality assessment of narrative review articles|Baethge|2019"}
+
+  - id: brasil
+    titulo: "Brasil: dados, regulação e comunidade"
+    intro: "Informações regulatórias mudam; confirme sempre na fonte oficial antes de decidir qualquer coisa."
+    itens:
+      - {n: SisGen, u: "https://sisgen.gov.br/", d: "Cadastro obrigatório de acesso a patrimônio genético brasileiro (inclui microrganismos de ocorrência nacional) para pesquisa e desenvolvimento tecnológico, conforme a Lei 13.123/2015."}
+      - {n: "Lei 15.070/2024 (Lei dos Bioinsumos)", u: "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/Lei/L15070.htm", d: "Marco legal de produção, registro e comercialização de bioinsumos; a regulamentação infralegal está a cargo do MAPA."}
+      - {n: ABraOM, u: "https://abraom.ib.usp.br/", d: "Arquivo Brasileiro Online de Mutações: variantes de 1.171 idosos de São Paulo (WGS) e 609 (exoma). Referência essencial de frequências para populações miscigenadas brasileiras.", p: "Whole-genome sequencing of 1,171 elderly admixed individuals from Brazil|Naslavsky|2022", doi: "10.1038/s41467-022-28648-3"}
+      - {n: "Comunidad de Desarrolladores de Software en Bioinformática", u: "https://comunidadbioinfo.github.io/", d: "Comunidade latino-americana de bioinformática (espanhol)."}
+
+leituras:
+  titulo: "Leituras-chave sobre *C. auris* e genômica fúngica"
+  intro: "Referências verificadas no Crossref. Esta não é uma revisão de literatura: é um ponto de partida."
+  itens:
+    - {p: "Simultaneous Emergence of Multidrug-Resistant Candida auris on 3 Continents Confirmed by Whole-Genome Sequencing and Epidemiological Analyses|Lockhart|2017"}
+    - {p: "Genomic insights into multidrug-resistance, mating and virulence in Candida auris and related emerging species|Muñoz|2018"}
+    - {p: "Tracing the Evolutionary History and Global Expansion of Candida auris Using Population Genomic Analyses|Chow|2020"}
+    - {p: "Clade-specific chromosomal rearrangements and loss of subtelomeric adhesins in Candida auris|Muñoz|2021"}
+    - {p: "Comparing genomic variant identification protocols for Candida auris|Crawford|2023"}
+    - {p: "Phylogenomic analysis of the Candida auris-Candida haemulonii clade and related taxa in the Metschnikowiaceae, and proposal of thirteen new genera, fifty-five new combinations and nine new species|Liu|2024"}
+    - {p: "The WHO fungal priority pathogens list as a game-changer|Fisher|2023"}
+    - {p: "Updated Genomic Epidemiologic Description of Candida (Candidozyma) auris, United States|Misas|2026"}
